@@ -1,0 +1,1505 @@
+Cohort,Field,Bin,Participants
+All adults,RIDAGEYR,20.0 to 24.0,1082
+All adults,RIDAGEYR,24.0 to 28.0,1117
+All adults,RIDAGEYR,28.0 to 32.0,1150
+All adults,RIDAGEYR,32.0 to 36.0,1143
+All adults,RIDAGEYR,36.0 to 40.0,1102
+All adults,RIDAGEYR,40.0 to 44.0,1143
+All adults,RIDAGEYR,44.0 to 48.0,1129
+All adults,RIDAGEYR,48.0 to 52.0,1071
+All adults,RIDAGEYR,52.0 to 56.0,1169
+All adults,RIDAGEYR,56.0 to 60.0,1059
+All adults,RIDAGEYR,60.0 to 64.0,1413
+All adults,RIDAGEYR,64.0 to 68.0,1108
+All adults,RIDAGEYR,68.0 to 72.0,936
+All adults,RIDAGEYR,72.0 to 76.0,751
+All adults,RIDAGEYR,76.0 to 80.0,1684
+All adults,BMXBMI,14.1 to 17.7,147
+All adults,BMXBMI,17.7 to 21.3,1287
+All adults,BMXBMI,21.3 to 24.9,3057
+All adults,BMXBMI,24.9 to 28.5,3832
+All adults,BMXBMI,28.5 to 32.1,3132
+All adults,BMXBMI,32.1 to 35.7,2032
+All adults,BMXBMI,35.7 to 39.3,1162
+All adults,BMXBMI,39.3 to 42.9,635
+All adults,BMXBMI,42.9 to 46.5,373
+All adults,BMXBMI,46.5 to 50.2,195
+All adults,BMXBMI,50.2 to 53.8,111
+All adults,BMXBMI,53.8 to 57.4,64
+All adults,BMXBMI,57.4 to 61.0,34
+All adults,BMXBMI,61.0 to 64.6,20
+All adults,BMXBMI,64.6 to 68.2,11
+All adults,BMXBMI,68.2 to 71.8,3
+All adults,BMXBMI,71.8 to 75.4,2
+All adults,BMXBMI,75.4 to 79.0,1
+All adults,BMXBMI,79.0 to 82.6,0
+All adults,BMXBMI,82.6 to 86.2,3
+All adults,Systolic_BP,64.7 to 73.3,4
+All adults,Systolic_BP,73.3 to 82.0,6
+All adults,Systolic_BP,82.0 to 90.7,57
+All adults,Systolic_BP,90.7 to 99.3,594
+All adults,Systolic_BP,99.3 to 108.0,1824
+All adults,Systolic_BP,108.0 to 116.7,3095
+All adults,Systolic_BP,116.7 to 125.3,3485
+All adults,Systolic_BP,125.3 to 134.0,2326
+All adults,Systolic_BP,134.0 to 142.7,1853
+All adults,Systolic_BP,142.7 to 151.3,969
+All adults,Systolic_BP,151.3 to 160.0,660
+All adults,Systolic_BP,160.0 to 168.7,377
+All adults,Systolic_BP,168.7 to 177.3,187
+All adults,Systolic_BP,177.3 to 186.0,122
+All adults,Systolic_BP,186.0 to 194.7,71
+All adults,Systolic_BP,194.7 to 203.3,30
+All adults,Systolic_BP,203.3 to 212.0,21
+All adults,Systolic_BP,212.0 to 220.7,9
+All adults,Systolic_BP,220.7 to 229.3,6
+All adults,Systolic_BP,229.3 to 238.0,3
+All adults,Diastolic_BP,0.0 to 7.1,47
+All adults,Diastolic_BP,7.1 to 14.2,14
+All adults,Diastolic_BP,14.2 to 21.3,28
+All adults,Diastolic_BP,21.3 to 28.4,27
+All adults,Diastolic_BP,28.4 to 35.5,60
+All adults,Diastolic_BP,35.5 to 42.6,106
+All adults,Diastolic_BP,42.6 to 49.7,335
+All adults,Diastolic_BP,49.7 to 56.8,1189
+All adults,Diastolic_BP,56.8 to 63.9,2177
+All adults,Diastolic_BP,63.9 to 71.0,3840
+All adults,Diastolic_BP,71.0 to 78.1,4097
+All adults,Diastolic_BP,78.1 to 85.2,2086
+All adults,Diastolic_BP,85.2 to 92.3,1119
+All adults,Diastolic_BP,92.3 to 99.4,376
+All adults,Diastolic_BP,99.4 to 106.5,135
+All adults,Diastolic_BP,106.5 to 113.6,42
+All adults,Diastolic_BP,113.6 to 120.7,12
+All adults,Diastolic_BP,120.7 to 127.8,7
+All adults,Diastolic_BP,127.8 to 134.9,0
+All adults,Diastolic_BP,134.9 to 142.0,2
+All adults,LBXTC,69.0 to 106.2,140
+All adults,LBXTC,106.2 to 143.4,1737
+All adults,LBXTC,143.4 to 180.6,4995
+All adults,LBXTC,180.6 to 217.8,5119
+All adults,LBXTC,217.8 to 255.0,2477
+All adults,LBXTC,255.0 to 292.2,761
+All adults,LBXTC,292.2 to 329.4,144
+All adults,LBXTC,329.4 to 366.6,45
+All adults,LBXTC,366.6 to 403.8,5
+All adults,LBXTC,403.8 to 441.0,6
+All adults,LBXTC,441.0 to 478.2,2
+All adults,LBXTC,478.2 to 515.4,0
+All adults,LBXTC,515.4 to 552.6,3
+All adults,LBXTC,552.6 to 589.8,0
+All adults,LBXTC,589.8 to 627.0,1
+All adults,LBXTC,627.0 to 664.2,0
+All adults,LBXTC,664.2 to 701.4,0
+All adults,LBXTC,701.4 to 738.6,0
+All adults,LBXTC,738.6 to 775.8,0
+All adults,LBXTC,775.8 to 813.0,1
+All adults,LBDHDD,6.0 to 17.0,8
+All adults,LBDHDD,17.0 to 28.0,251
+All adults,LBDHDD,28.0 to 39.0,2276
+All adults,LBDHDD,39.0 to 50.0,4726
+All adults,LBDHDD,50.0 to 61.0,3866
+All adults,LBDHDD,61.0 to 72.0,2255
+All adults,LBDHDD,72.0 to 83.0,1219
+All adults,LBDHDD,83.0 to 94.0,512
+All adults,LBDHDD,94.0 to 105.0,189
+All adults,LBDHDD,105.0 to 116.0,67
+All adults,LBDHDD,116.0 to 127.0,32
+All adults,LBDHDD,127.0 to 138.0,15
+All adults,LBDHDD,138.0 to 149.0,9
+All adults,LBDHDD,149.0 to 160.0,5
+All adults,LBDHDD,160.0 to 171.0,2
+All adults,LBDHDD,171.0 to 182.0,2
+All adults,LBDHDD,182.0 to 193.0,1
+All adults,LBDHDD,193.0 to 204.0,0
+All adults,LBDHDD,204.0 to 215.0,0
+All adults,LBDHDD,215.0 to 226.0,1
+All adults,Diabetes,No,14128
+All adults,Diabetes,Yes,2442
+All adults,Smoking_Status,Never,9792
+All adults,Smoking_Status,Former,3984
+All adults,Smoking_Status,Current,3268
+All adults,Sex,Female,8850
+All adults,Sex,Male,8207
+All adults,Race/ethnicity,Non-Hispanic White,6270
+All adults,Race/ethnicity,Non-Hispanic Black,3673
+All adults,Race/ethnicity,Mexican American,2497
+All adults,Race/ethnicity,Non-Hispanic Asian,2168
+All adults,Race/ethnicity,Other Hispanic,1793
+All adults,Race/ethnicity,Other / Multiracial,656
+Sex · Female,RIDAGEYR,20.0 to 24.0,549
+Sex · Female,RIDAGEYR,24.0 to 28.0,574
+Sex · Female,RIDAGEYR,28.0 to 32.0,622
+Sex · Female,RIDAGEYR,32.0 to 36.0,560
+Sex · Female,RIDAGEYR,36.0 to 40.0,602
+Sex · Female,RIDAGEYR,40.0 to 44.0,636
+Sex · Female,RIDAGEYR,44.0 to 48.0,599
+Sex · Female,RIDAGEYR,48.0 to 52.0,573
+Sex · Female,RIDAGEYR,52.0 to 56.0,612
+Sex · Female,RIDAGEYR,56.0 to 60.0,539
+Sex · Female,RIDAGEYR,60.0 to 64.0,711
+Sex · Female,RIDAGEYR,64.0 to 68.0,557
+Sex · Female,RIDAGEYR,68.0 to 72.0,465
+Sex · Female,RIDAGEYR,72.0 to 76.0,386
+Sex · Female,RIDAGEYR,76.0 to 80.0,865
+Sex · Female,BMXBMI,14.1 to 17.7,85
+Sex · Female,BMXBMI,17.7 to 21.3,782
+Sex · Female,BMXBMI,21.3 to 24.9,1553
+Sex · Female,BMXBMI,24.9 to 28.5,1696
+Sex · Female,BMXBMI,28.5 to 32.1,1501
+Sex · Female,BMXBMI,32.1 to 35.7,1091
+Sex · Female,BMXBMI,35.7 to 39.3,720
+Sex · Female,BMXBMI,39.3 to 42.9,396
+Sex · Female,BMXBMI,42.9 to 46.5,250
+Sex · Female,BMXBMI,46.5 to 50.2,138
+Sex · Female,BMXBMI,50.2 to 53.8,77
+Sex · Female,BMXBMI,53.8 to 57.4,42
+Sex · Female,BMXBMI,57.4 to 61.0,24
+Sex · Female,BMXBMI,61.0 to 64.6,16
+Sex · Female,BMXBMI,64.6 to 68.2,10
+Sex · Female,BMXBMI,68.2 to 71.8,2
+Sex · Female,BMXBMI,71.8 to 75.4,1
+Sex · Female,BMXBMI,75.4 to 79.0,1
+Sex · Female,BMXBMI,79.0 to 82.6,0
+Sex · Female,BMXBMI,82.6 to 86.2,2
+Sex · Female,Systolic_BP,64.7 to 73.3,1
+Sex · Female,Systolic_BP,73.3 to 82.0,3
+Sex · Female,Systolic_BP,82.0 to 90.7,44
+Sex · Female,Systolic_BP,90.7 to 99.3,456
+Sex · Female,Systolic_BP,99.3 to 108.0,1213
+Sex · Female,Systolic_BP,108.0 to 116.7,1659
+Sex · Female,Systolic_BP,116.7 to 125.3,1588
+Sex · Female,Systolic_BP,125.3 to 134.0,1029
+Sex · Female,Systolic_BP,134.0 to 142.7,844
+Sex · Female,Systolic_BP,142.7 to 151.3,492
+Sex · Female,Systolic_BP,151.3 to 160.0,333
+Sex · Female,Systolic_BP,160.0 to 168.7,201
+Sex · Female,Systolic_BP,168.7 to 177.3,110
+Sex · Female,Systolic_BP,177.3 to 186.0,67
+Sex · Female,Systolic_BP,186.0 to 194.7,40
+Sex · Female,Systolic_BP,194.7 to 203.3,19
+Sex · Female,Systolic_BP,203.3 to 212.0,15
+Sex · Female,Systolic_BP,212.0 to 220.7,4
+Sex · Female,Systolic_BP,220.7 to 229.3,4
+Sex · Female,Systolic_BP,229.3 to 238.0,1
+Sex · Female,Diastolic_BP,0.0 to 7.1,25
+Sex · Female,Diastolic_BP,7.1 to 14.2,8
+Sex · Female,Diastolic_BP,14.2 to 21.3,19
+Sex · Female,Diastolic_BP,21.3 to 28.4,14
+Sex · Female,Diastolic_BP,28.4 to 35.5,34
+Sex · Female,Diastolic_BP,35.5 to 42.6,62
+Sex · Female,Diastolic_BP,42.6 to 49.7,194
+Sex · Female,Diastolic_BP,49.7 to 56.8,654
+Sex · Female,Diastolic_BP,56.8 to 63.9,1289
+Sex · Female,Diastolic_BP,63.9 to 71.0,2132
+Sex · Female,Diastolic_BP,71.0 to 78.1,2052
+Sex · Female,Diastolic_BP,78.1 to 85.2,972
+Sex · Female,Diastolic_BP,85.2 to 92.3,453
+Sex · Female,Diastolic_BP,92.3 to 99.4,143
+Sex · Female,Diastolic_BP,99.4 to 106.5,48
+Sex · Female,Diastolic_BP,106.5 to 113.6,15
+Sex · Female,Diastolic_BP,113.6 to 120.7,5
+Sex · Female,Diastolic_BP,120.7 to 127.8,4
+Sex · Female,Diastolic_BP,127.8 to 134.9,0
+Sex · Female,Diastolic_BP,134.9 to 142.0,0
+Sex · Female,LBXTC,69.0 to 106.2,40
+Sex · Female,LBXTC,106.2 to 143.4,721
+Sex · Female,LBXTC,143.4 to 180.6,2586
+Sex · Female,LBXTC,180.6 to 217.8,2777
+Sex · Female,LBXTC,217.8 to 255.0,1363
+Sex · Female,LBXTC,255.0 to 292.2,422
+Sex · Female,LBXTC,292.2 to 329.4,88
+Sex · Female,LBXTC,329.4 to 366.6,28
+Sex · Female,LBXTC,366.6 to 403.8,2
+Sex · Female,LBXTC,403.8 to 441.0,3
+Sex · Female,LBXTC,441.0 to 478.2,2
+Sex · Female,LBXTC,478.2 to 515.4,0
+Sex · Female,LBXTC,515.4 to 552.6,0
+Sex · Female,LBXTC,552.6 to 589.8,0
+Sex · Female,LBXTC,589.8 to 627.0,1
+Sex · Female,LBXTC,627.0 to 664.2,0
+Sex · Female,LBXTC,664.2 to 701.4,0
+Sex · Female,LBXTC,701.4 to 738.6,0
+Sex · Female,LBXTC,738.6 to 775.8,0
+Sex · Female,LBXTC,775.8 to 813.0,1
+Sex · Female,LBDHDD,6.0 to 17.0,1
+Sex · Female,LBDHDD,17.0 to 28.0,54
+Sex · Female,LBDHDD,28.0 to 39.0,628
+Sex · Female,LBDHDD,39.0 to 50.0,2028
+Sex · Female,LBDHDD,50.0 to 61.0,2255
+Sex · Female,LBDHDD,61.0 to 72.0,1530
+Sex · Female,LBDHDD,72.0 to 83.0,887
+Sex · Female,LBDHDD,83.0 to 94.0,398
+Sex · Female,LBDHDD,94.0 to 105.0,160
+Sex · Female,LBDHDD,105.0 to 116.0,50
+Sex · Female,LBDHDD,116.0 to 127.0,21
+Sex · Female,LBDHDD,127.0 to 138.0,7
+Sex · Female,LBDHDD,138.0 to 149.0,6
+Sex · Female,LBDHDD,149.0 to 160.0,5
+Sex · Female,LBDHDD,160.0 to 171.0,1
+Sex · Female,LBDHDD,171.0 to 182.0,1
+Sex · Female,LBDHDD,182.0 to 193.0,1
+Sex · Female,LBDHDD,193.0 to 204.0,0
+Sex · Female,LBDHDD,204.0 to 215.0,0
+Sex · Female,LBDHDD,215.0 to 226.0,1
+Sex · Female,Diabetes,No,7436
+Sex · Female,Diabetes,Yes,1159
+Sex · Female,Smoking_Status,Never,5938
+Sex · Female,Smoking_Status,Former,1511
+Sex · Female,Smoking_Status,Current,1395
+Sex · Female,Sex,Female,8850
+Sex · Female,Race/ethnicity,Non-Hispanic White,3176
+Sex · Female,Race/ethnicity,Non-Hispanic Black,1914
+Sex · Female,Race/ethnicity,Mexican American,1306
+Sex · Female,Race/ethnicity,Non-Hispanic Asian,1134
+Sex · Female,Race/ethnicity,Other Hispanic,1006
+Sex · Female,Race/ethnicity,Other / Multiracial,314
+Sex · Male,RIDAGEYR,20.0 to 24.0,533
+Sex · Male,RIDAGEYR,24.0 to 28.0,543
+Sex · Male,RIDAGEYR,28.0 to 32.0,528
+Sex · Male,RIDAGEYR,32.0 to 36.0,583
+Sex · Male,RIDAGEYR,36.0 to 40.0,500
+Sex · Male,RIDAGEYR,40.0 to 44.0,507
+Sex · Male,RIDAGEYR,44.0 to 48.0,530
+Sex · Male,RIDAGEYR,48.0 to 52.0,498
+Sex · Male,RIDAGEYR,52.0 to 56.0,557
+Sex · Male,RIDAGEYR,56.0 to 60.0,520
+Sex · Male,RIDAGEYR,60.0 to 64.0,702
+Sex · Male,RIDAGEYR,64.0 to 68.0,551
+Sex · Male,RIDAGEYR,68.0 to 72.0,471
+Sex · Male,RIDAGEYR,72.0 to 76.0,365
+Sex · Male,RIDAGEYR,76.0 to 80.0,819
+Sex · Male,BMXBMI,14.1 to 17.7,62
+Sex · Male,BMXBMI,17.7 to 21.3,505
+Sex · Male,BMXBMI,21.3 to 24.9,1504
+Sex · Male,BMXBMI,24.9 to 28.5,2136
+Sex · Male,BMXBMI,28.5 to 32.1,1631
+Sex · Male,BMXBMI,32.1 to 35.7,941
+Sex · Male,BMXBMI,35.7 to 39.3,442
+Sex · Male,BMXBMI,39.3 to 42.9,239
+Sex · Male,BMXBMI,42.9 to 46.5,123
+Sex · Male,BMXBMI,46.5 to 50.2,57
+Sex · Male,BMXBMI,50.2 to 53.8,34
+Sex · Male,BMXBMI,53.8 to 57.4,22
+Sex · Male,BMXBMI,57.4 to 61.0,10
+Sex · Male,BMXBMI,61.0 to 64.6,4
+Sex · Male,BMXBMI,64.6 to 68.2,1
+Sex · Male,BMXBMI,68.2 to 71.8,1
+Sex · Male,BMXBMI,71.8 to 75.4,1
+Sex · Male,BMXBMI,75.4 to 79.0,0
+Sex · Male,BMXBMI,79.0 to 82.6,0
+Sex · Male,BMXBMI,82.6 to 86.2,1
+Sex · Male,Systolic_BP,64.7 to 73.3,3
+Sex · Male,Systolic_BP,73.3 to 82.0,3
+Sex · Male,Systolic_BP,82.0 to 90.7,13
+Sex · Male,Systolic_BP,90.7 to 99.3,138
+Sex · Male,Systolic_BP,99.3 to 108.0,611
+Sex · Male,Systolic_BP,108.0 to 116.7,1436
+Sex · Male,Systolic_BP,116.7 to 125.3,1897
+Sex · Male,Systolic_BP,125.3 to 134.0,1297
+Sex · Male,Systolic_BP,134.0 to 142.7,1009
+Sex · Male,Systolic_BP,142.7 to 151.3,477
+Sex · Male,Systolic_BP,151.3 to 160.0,327
+Sex · Male,Systolic_BP,160.0 to 168.7,176
+Sex · Male,Systolic_BP,168.7 to 177.3,77
+Sex · Male,Systolic_BP,177.3 to 186.0,55
+Sex · Male,Systolic_BP,186.0 to 194.7,31
+Sex · Male,Systolic_BP,194.7 to 203.3,11
+Sex · Male,Systolic_BP,203.3 to 212.0,6
+Sex · Male,Systolic_BP,212.0 to 220.7,5
+Sex · Male,Systolic_BP,220.7 to 229.3,2
+Sex · Male,Systolic_BP,229.3 to 238.0,2
+Sex · Male,Diastolic_BP,0.0 to 7.1,22
+Sex · Male,Diastolic_BP,7.1 to 14.2,6
+Sex · Male,Diastolic_BP,14.2 to 21.3,9
+Sex · Male,Diastolic_BP,21.3 to 28.4,13
+Sex · Male,Diastolic_BP,28.4 to 35.5,26
+Sex · Male,Diastolic_BP,35.5 to 42.6,44
+Sex · Male,Diastolic_BP,42.6 to 49.7,141
+Sex · Male,Diastolic_BP,49.7 to 56.8,535
+Sex · Male,Diastolic_BP,56.8 to 63.9,888
+Sex · Male,Diastolic_BP,63.9 to 71.0,1708
+Sex · Male,Diastolic_BP,71.0 to 78.1,2045
+Sex · Male,Diastolic_BP,78.1 to 85.2,1114
+Sex · Male,Diastolic_BP,85.2 to 92.3,666
+Sex · Male,Diastolic_BP,92.3 to 99.4,233
+Sex · Male,Diastolic_BP,99.4 to 106.5,87
+Sex · Male,Diastolic_BP,106.5 to 113.6,27
+Sex · Male,Diastolic_BP,113.6 to 120.7,7
+Sex · Male,Diastolic_BP,120.7 to 127.8,3
+Sex · Male,Diastolic_BP,127.8 to 134.9,0
+Sex · Male,Diastolic_BP,134.9 to 142.0,2
+Sex · Male,LBXTC,69.0 to 106.2,100
+Sex · Male,LBXTC,106.2 to 143.4,1016
+Sex · Male,LBXTC,143.4 to 180.6,2409
+Sex · Male,LBXTC,180.6 to 217.8,2342
+Sex · Male,LBXTC,217.8 to 255.0,1114
+Sex · Male,LBXTC,255.0 to 292.2,339
+Sex · Male,LBXTC,292.2 to 329.4,56
+Sex · Male,LBXTC,329.4 to 366.6,17
+Sex · Male,LBXTC,366.6 to 403.8,3
+Sex · Male,LBXTC,403.8 to 441.0,3
+Sex · Male,LBXTC,441.0 to 478.2,0
+Sex · Male,LBXTC,478.2 to 515.4,0
+Sex · Male,LBXTC,515.4 to 552.6,3
+Sex · Male,LBXTC,552.6 to 589.8,0
+Sex · Male,LBXTC,589.8 to 627.0,0
+Sex · Male,LBXTC,627.0 to 664.2,0
+Sex · Male,LBXTC,664.2 to 701.4,0
+Sex · Male,LBXTC,701.4 to 738.6,0
+Sex · Male,LBXTC,738.6 to 775.8,0
+Sex · Male,LBXTC,775.8 to 813.0,0
+Sex · Male,LBDHDD,6.0 to 17.0,7
+Sex · Male,LBDHDD,17.0 to 28.0,197
+Sex · Male,LBDHDD,28.0 to 39.0,1648
+Sex · Male,LBDHDD,39.0 to 50.0,2698
+Sex · Male,LBDHDD,50.0 to 61.0,1611
+Sex · Male,LBDHDD,61.0 to 72.0,725
+Sex · Male,LBDHDD,72.0 to 83.0,332
+Sex · Male,LBDHDD,83.0 to 94.0,114
+Sex · Male,LBDHDD,94.0 to 105.0,29
+Sex · Male,LBDHDD,105.0 to 116.0,17
+Sex · Male,LBDHDD,116.0 to 127.0,11
+Sex · Male,LBDHDD,127.0 to 138.0,8
+Sex · Male,LBDHDD,138.0 to 149.0,3
+Sex · Male,LBDHDD,149.0 to 160.0,0
+Sex · Male,LBDHDD,160.0 to 171.0,1
+Sex · Male,LBDHDD,171.0 to 182.0,1
+Sex · Male,LBDHDD,182.0 to 193.0,0
+Sex · Male,LBDHDD,193.0 to 204.0,0
+Sex · Male,LBDHDD,204.0 to 215.0,0
+Sex · Male,LBDHDD,215.0 to 226.0,0
+Sex · Male,Diabetes,No,6692
+Sex · Male,Diabetes,Yes,1283
+Sex · Male,Smoking_Status,Never,3854
+Sex · Male,Smoking_Status,Former,2473
+Sex · Male,Smoking_Status,Current,1873
+Sex · Male,Sex,Male,8207
+Sex · Male,Race/ethnicity,Non-Hispanic White,3094
+Sex · Male,Race/ethnicity,Non-Hispanic Black,1759
+Sex · Male,Race/ethnicity,Mexican American,1191
+Sex · Male,Race/ethnicity,Non-Hispanic Asian,1034
+Sex · Male,Race/ethnicity,Other Hispanic,787
+Sex · Male,Race/ethnicity,Other / Multiracial,342
+Race/ethnicity · Mexican American,RIDAGEYR,20.0 to 24.0,182
+Race/ethnicity · Mexican American,RIDAGEYR,24.0 to 28.0,182
+Race/ethnicity · Mexican American,RIDAGEYR,28.0 to 32.0,160
+Race/ethnicity · Mexican American,RIDAGEYR,32.0 to 36.0,189
+Race/ethnicity · Mexican American,RIDAGEYR,36.0 to 40.0,192
+Race/ethnicity · Mexican American,RIDAGEYR,40.0 to 44.0,206
+Race/ethnicity · Mexican American,RIDAGEYR,44.0 to 48.0,173
+Race/ethnicity · Mexican American,RIDAGEYR,48.0 to 52.0,159
+Race/ethnicity · Mexican American,RIDAGEYR,52.0 to 56.0,167
+Race/ethnicity · Mexican American,RIDAGEYR,56.0 to 60.0,141
+Race/ethnicity · Mexican American,RIDAGEYR,60.0 to 64.0,243
+Race/ethnicity · Mexican American,RIDAGEYR,64.0 to 68.0,167
+Race/ethnicity · Mexican American,RIDAGEYR,68.0 to 72.0,135
+Race/ethnicity · Mexican American,RIDAGEYR,72.0 to 76.0,81
+Race/ethnicity · Mexican American,RIDAGEYR,76.0 to 80.0,120
+Race/ethnicity · Mexican American,BMXBMI,14.1 to 17.7,8
+Race/ethnicity · Mexican American,BMXBMI,17.7 to 21.3,85
+Race/ethnicity · Mexican American,BMXBMI,21.3 to 24.9,273
+Race/ethnicity · Mexican American,BMXBMI,24.9 to 28.5,574
+Race/ethnicity · Mexican American,BMXBMI,28.5 to 32.1,596
+Race/ethnicity · Mexican American,BMXBMI,32.1 to 35.7,361
+Race/ethnicity · Mexican American,BMXBMI,35.7 to 39.3,226
+Race/ethnicity · Mexican American,BMXBMI,39.3 to 42.9,109
+Race/ethnicity · Mexican American,BMXBMI,42.9 to 46.5,56
+Race/ethnicity · Mexican American,BMXBMI,46.5 to 50.2,35
+Race/ethnicity · Mexican American,BMXBMI,50.2 to 53.8,17
+Race/ethnicity · Mexican American,BMXBMI,53.8 to 57.4,9
+Race/ethnicity · Mexican American,BMXBMI,57.4 to 61.0,8
+Race/ethnicity · Mexican American,BMXBMI,61.0 to 64.6,1
+Race/ethnicity · Mexican American,BMXBMI,64.6 to 68.2,0
+Race/ethnicity · Mexican American,BMXBMI,68.2 to 71.8,0
+Race/ethnicity · Mexican American,BMXBMI,71.8 to 75.4,0
+Race/ethnicity · Mexican American,BMXBMI,75.4 to 79.0,0
+Race/ethnicity · Mexican American,BMXBMI,79.0 to 82.6,0
+Race/ethnicity · Mexican American,BMXBMI,82.6 to 86.2,0
+Race/ethnicity · Mexican American,Systolic_BP,64.7 to 73.3,0
+Race/ethnicity · Mexican American,Systolic_BP,73.3 to 82.0,1
+Race/ethnicity · Mexican American,Systolic_BP,82.0 to 90.7,8
+Race/ethnicity · Mexican American,Systolic_BP,90.7 to 99.3,83
+Race/ethnicity · Mexican American,Systolic_BP,99.3 to 108.0,284
+Race/ethnicity · Mexican American,Systolic_BP,108.0 to 116.7,450
+Race/ethnicity · Mexican American,Systolic_BP,116.7 to 125.3,548
+Race/ethnicity · Mexican American,Systolic_BP,125.3 to 134.0,358
+Race/ethnicity · Mexican American,Systolic_BP,134.0 to 142.7,274
+Race/ethnicity · Mexican American,Systolic_BP,142.7 to 151.3,129
+Race/ethnicity · Mexican American,Systolic_BP,151.3 to 160.0,66
+Race/ethnicity · Mexican American,Systolic_BP,160.0 to 168.7,50
+Race/ethnicity · Mexican American,Systolic_BP,168.7 to 177.3,21
+Race/ethnicity · Mexican American,Systolic_BP,177.3 to 186.0,11
+Race/ethnicity · Mexican American,Systolic_BP,186.0 to 194.7,9
+Race/ethnicity · Mexican American,Systolic_BP,194.7 to 203.3,2
+Race/ethnicity · Mexican American,Systolic_BP,203.3 to 212.0,5
+Race/ethnicity · Mexican American,Systolic_BP,212.0 to 220.7,1
+Race/ethnicity · Mexican American,Systolic_BP,220.7 to 229.3,0
+Race/ethnicity · Mexican American,Systolic_BP,229.3 to 238.0,0
+Race/ethnicity · Mexican American,Diastolic_BP,0.0 to 7.1,4
+Race/ethnicity · Mexican American,Diastolic_BP,7.1 to 14.2,2
+Race/ethnicity · Mexican American,Diastolic_BP,14.2 to 21.3,4
+Race/ethnicity · Mexican American,Diastolic_BP,21.3 to 28.4,5
+Race/ethnicity · Mexican American,Diastolic_BP,28.4 to 35.5,10
+Race/ethnicity · Mexican American,Diastolic_BP,35.5 to 42.6,11
+Race/ethnicity · Mexican American,Diastolic_BP,42.6 to 49.7,44
+Race/ethnicity · Mexican American,Diastolic_BP,49.7 to 56.8,185
+Race/ethnicity · Mexican American,Diastolic_BP,56.8 to 63.9,347
+Race/ethnicity · Mexican American,Diastolic_BP,63.9 to 71.0,613
+Race/ethnicity · Mexican American,Diastolic_BP,71.0 to 78.1,620
+Race/ethnicity · Mexican American,Diastolic_BP,78.1 to 85.2,266
+Race/ethnicity · Mexican American,Diastolic_BP,85.2 to 92.3,119
+Race/ethnicity · Mexican American,Diastolic_BP,92.3 to 99.4,46
+Race/ethnicity · Mexican American,Diastolic_BP,99.4 to 106.5,17
+Race/ethnicity · Mexican American,Diastolic_BP,106.5 to 113.6,4
+Race/ethnicity · Mexican American,Diastolic_BP,113.6 to 120.7,2
+Race/ethnicity · Mexican American,Diastolic_BP,120.7 to 127.8,0
+Race/ethnicity · Mexican American,Diastolic_BP,127.8 to 134.9,0
+Race/ethnicity · Mexican American,Diastolic_BP,134.9 to 142.0,1
+Race/ethnicity · Mexican American,LBXTC,69.0 to 106.2,18
+Race/ethnicity · Mexican American,LBXTC,106.2 to 143.4,225
+Race/ethnicity · Mexican American,LBXTC,143.4 to 180.6,755
+Race/ethnicity · Mexican American,LBXTC,180.6 to 217.8,804
+Race/ethnicity · Mexican American,LBXTC,217.8 to 255.0,383
+Race/ethnicity · Mexican American,LBXTC,255.0 to 292.2,99
+Race/ethnicity · Mexican American,LBXTC,292.2 to 329.4,24
+Race/ethnicity · Mexican American,LBXTC,329.4 to 366.6,7
+Race/ethnicity · Mexican American,LBXTC,366.6 to 403.8,1
+Race/ethnicity · Mexican American,LBXTC,403.8 to 441.0,1
+Race/ethnicity · Mexican American,LBXTC,441.0 to 478.2,0
+Race/ethnicity · Mexican American,LBXTC,478.2 to 515.4,0
+Race/ethnicity · Mexican American,LBXTC,515.4 to 552.6,0
+Race/ethnicity · Mexican American,LBXTC,552.6 to 589.8,0
+Race/ethnicity · Mexican American,LBXTC,589.8 to 627.0,0
+Race/ethnicity · Mexican American,LBXTC,627.0 to 664.2,0
+Race/ethnicity · Mexican American,LBXTC,664.2 to 701.4,0
+Race/ethnicity · Mexican American,LBXTC,701.4 to 738.6,0
+Race/ethnicity · Mexican American,LBXTC,738.6 to 775.8,0
+Race/ethnicity · Mexican American,LBXTC,775.8 to 813.0,0
+Race/ethnicity · Mexican American,LBDHDD,6.0 to 17.0,2
+Race/ethnicity · Mexican American,LBDHDD,17.0 to 28.0,47
+Race/ethnicity · Mexican American,LBDHDD,28.0 to 39.0,415
+Race/ethnicity · Mexican American,LBDHDD,39.0 to 50.0,815
+Race/ethnicity · Mexican American,LBDHDD,50.0 to 61.0,604
+Race/ethnicity · Mexican American,LBDHDD,61.0 to 72.0,278
+Race/ethnicity · Mexican American,LBDHDD,72.0 to 83.0,105
+Race/ethnicity · Mexican American,LBDHDD,83.0 to 94.0,37
+Race/ethnicity · Mexican American,LBDHDD,94.0 to 105.0,11
+Race/ethnicity · Mexican American,LBDHDD,105.0 to 116.0,1
+Race/ethnicity · Mexican American,LBDHDD,116.0 to 127.0,0
+Race/ethnicity · Mexican American,LBDHDD,127.0 to 138.0,1
+Race/ethnicity · Mexican American,LBDHDD,138.0 to 149.0,1
+Race/ethnicity · Mexican American,LBDHDD,149.0 to 160.0,0
+Race/ethnicity · Mexican American,LBDHDD,160.0 to 171.0,0
+Race/ethnicity · Mexican American,LBDHDD,171.0 to 182.0,0
+Race/ethnicity · Mexican American,LBDHDD,182.0 to 193.0,0
+Race/ethnicity · Mexican American,LBDHDD,193.0 to 204.0,0
+Race/ethnicity · Mexican American,LBDHDD,204.0 to 215.0,0
+Race/ethnicity · Mexican American,LBDHDD,215.0 to 226.0,0
+Race/ethnicity · Mexican American,Diabetes,No,1984
+Race/ethnicity · Mexican American,Diabetes,Yes,453
+Race/ethnicity · Mexican American,Smoking_Status,Never,1609
+Race/ethnicity · Mexican American,Smoking_Status,Former,548
+Race/ethnicity · Mexican American,Smoking_Status,Current,337
+Race/ethnicity · Mexican American,Sex,Female,1306
+Race/ethnicity · Mexican American,Sex,Male,1191
+Race/ethnicity · Mexican American,Race/ethnicity,Mexican American,2497
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,20.0 to 24.0,108
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,24.0 to 28.0,155
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,28.0 to 32.0,192
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,32.0 to 36.0,170
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,36.0 to 40.0,155
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,40.0 to 44.0,188
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,44.0 to 48.0,168
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,48.0 to 52.0,173
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,52.0 to 56.0,176
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,56.0 to 60.0,135
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,60.0 to 64.0,145
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,64.0 to 68.0,135
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,68.0 to 72.0,91
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,72.0 to 76.0,75
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,76.0 to 80.0,102
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,14.1 to 17.7,35
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,17.7 to 21.3,331
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,21.3 to 24.9,702
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,24.9 to 28.5,547
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,28.5 to 32.1,259
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,32.1 to 35.7,102
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,35.7 to 39.3,31
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,39.3 to 42.9,11
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,42.9 to 46.5,4
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,46.5 to 50.2,1
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,50.2 to 53.8,2
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,53.8 to 57.4,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,57.4 to 61.0,1
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,61.0 to 64.6,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,64.6 to 68.2,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,68.2 to 71.8,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,71.8 to 75.4,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,75.4 to 79.0,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,79.0 to 82.6,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,82.6 to 86.2,0
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,64.7 to 73.3,1
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,73.3 to 82.0,0
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,82.0 to 90.7,7
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,90.7 to 99.3,108
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,99.3 to 108.0,295
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,108.0 to 116.7,421
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,116.7 to 125.3,428
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,125.3 to 134.0,245
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,134.0 to 142.7,188
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,142.7 to 151.3,86
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,151.3 to 160.0,79
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,160.0 to 168.7,37
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,168.7 to 177.3,22
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,177.3 to 186.0,7
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,186.0 to 194.7,5
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,194.7 to 203.3,4
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,203.3 to 212.0,1
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,212.0 to 220.7,1
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,220.7 to 229.3,0
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,229.3 to 238.0,0
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,0.0 to 7.1,5
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,7.1 to 14.2,0
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,14.2 to 21.3,1
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,21.3 to 28.4,1
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,28.4 to 35.5,6
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,35.5 to 42.6,12
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,42.6 to 49.7,22
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,49.7 to 56.8,104
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,56.8 to 63.9,217
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,63.9 to 71.0,442
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,71.0 to 78.1,593
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,78.1 to 85.2,322
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,85.2 to 92.3,142
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,92.3 to 99.4,47
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,99.4 to 106.5,15
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,106.5 to 113.6,5
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,113.6 to 120.7,1
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,120.7 to 127.8,0
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,127.8 to 134.9,0
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,134.9 to 142.0,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,69.0 to 106.2,12
+Race/ethnicity · Non-Hispanic Asian,LBXTC,106.2 to 143.4,175
+Race/ethnicity · Non-Hispanic Asian,LBXTC,143.4 to 180.6,580
+Race/ethnicity · Non-Hispanic Asian,LBXTC,180.6 to 217.8,677
+Race/ethnicity · Non-Hispanic Asian,LBXTC,217.8 to 255.0,338
+Race/ethnicity · Non-Hispanic Asian,LBXTC,255.0 to 292.2,102
+Race/ethnicity · Non-Hispanic Asian,LBXTC,292.2 to 329.4,15
+Race/ethnicity · Non-Hispanic Asian,LBXTC,329.4 to 366.6,4
+Race/ethnicity · Non-Hispanic Asian,LBXTC,366.6 to 403.8,1
+Race/ethnicity · Non-Hispanic Asian,LBXTC,403.8 to 441.0,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,441.0 to 478.2,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,478.2 to 515.4,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,515.4 to 552.6,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,552.6 to 589.8,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,589.8 to 627.0,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,627.0 to 664.2,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,664.2 to 701.4,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,701.4 to 738.6,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,738.6 to 775.8,0
+Race/ethnicity · Non-Hispanic Asian,LBXTC,775.8 to 813.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,6.0 to 17.0,1
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,17.0 to 28.0,17
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,28.0 to 39.0,247
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,39.0 to 50.0,589
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,50.0 to 61.0,476
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,61.0 to 72.0,317
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,72.0 to 83.0,147
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,83.0 to 94.0,66
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,94.0 to 105.0,33
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,105.0 to 116.0,6
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,116.0 to 127.0,3
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,127.0 to 138.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,138.0 to 149.0,2
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,149.0 to 160.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,160.0 to 171.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,171.0 to 182.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,182.0 to 193.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,193.0 to 204.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,204.0 to 215.0,0
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,215.0 to 226.0,0
+Race/ethnicity · Non-Hispanic Asian,Diabetes,No,1831
+Race/ethnicity · Non-Hispanic Asian,Diabetes,Yes,266
+Race/ethnicity · Non-Hispanic Asian,Smoking_Status,Never,1671
+Race/ethnicity · Non-Hispanic Asian,Smoking_Status,Former,310
+Race/ethnicity · Non-Hispanic Asian,Smoking_Status,Current,187
+Race/ethnicity · Non-Hispanic Asian,Sex,Female,1134
+Race/ethnicity · Non-Hispanic Asian,Sex,Male,1034
+Race/ethnicity · Non-Hispanic Asian,Race/ethnicity,Non-Hispanic Asian,2168
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,20.0 to 24.0,242
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,24.0 to 28.0,241
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,28.0 to 32.0,239
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,32.0 to 36.0,240
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,36.0 to 40.0,214
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,40.0 to 44.0,254
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,44.0 to 48.0,254
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,48.0 to 52.0,217
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,52.0 to 56.0,253
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,56.0 to 60.0,247
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,60.0 to 64.0,395
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,64.0 to 68.0,278
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,68.0 to 72.0,191
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,72.0 to 76.0,134
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,76.0 to 80.0,274
+Race/ethnicity · Non-Hispanic Black,BMXBMI,14.1 to 17.7,35
+Race/ethnicity · Non-Hispanic Black,BMXBMI,17.7 to 21.3,259
+Race/ethnicity · Non-Hispanic Black,BMXBMI,21.3 to 24.9,543
+Race/ethnicity · Non-Hispanic Black,BMXBMI,24.9 to 28.5,722
+Race/ethnicity · Non-Hispanic Black,BMXBMI,28.5 to 32.1,666
+Race/ethnicity · Non-Hispanic Black,BMXBMI,32.1 to 35.7,482
+Race/ethnicity · Non-Hispanic Black,BMXBMI,35.7 to 39.3,321
+Race/ethnicity · Non-Hispanic Black,BMXBMI,39.3 to 42.9,194
+Race/ethnicity · Non-Hispanic Black,BMXBMI,42.9 to 46.5,118
+Race/ethnicity · Non-Hispanic Black,BMXBMI,46.5 to 50.2,65
+Race/ethnicity · Non-Hispanic Black,BMXBMI,50.2 to 53.8,41
+Race/ethnicity · Non-Hispanic Black,BMXBMI,53.8 to 57.4,20
+Race/ethnicity · Non-Hispanic Black,BMXBMI,57.4 to 61.0,9
+Race/ethnicity · Non-Hispanic Black,BMXBMI,61.0 to 64.6,10
+Race/ethnicity · Non-Hispanic Black,BMXBMI,64.6 to 68.2,6
+Race/ethnicity · Non-Hispanic Black,BMXBMI,68.2 to 71.8,1
+Race/ethnicity · Non-Hispanic Black,BMXBMI,71.8 to 75.4,1
+Race/ethnicity · Non-Hispanic Black,BMXBMI,75.4 to 79.0,1
+Race/ethnicity · Non-Hispanic Black,BMXBMI,79.0 to 82.6,0
+Race/ethnicity · Non-Hispanic Black,BMXBMI,82.6 to 86.2,2
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,64.7 to 73.3,1
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,73.3 to 82.0,1
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,82.0 to 90.7,6
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,90.7 to 99.3,76
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,99.3 to 108.0,300
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,108.0 to 116.7,569
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,116.7 to 125.3,701
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,125.3 to 134.0,534
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,134.0 to 142.7,488
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,142.7 to 151.3,260
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,151.3 to 160.0,206
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,160.0 to 168.7,118
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,168.7 to 177.3,57
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,177.3 to 186.0,38
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,186.0 to 194.7,27
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,194.7 to 203.3,10
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,203.3 to 212.0,9
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,212.0 to 220.7,5
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,220.7 to 229.3,4
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,229.3 to 238.0,1
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,0.0 to 7.1,10
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,7.1 to 14.2,1
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,14.2 to 21.3,8
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,21.3 to 28.4,9
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,28.4 to 35.5,13
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,35.5 to 42.6,28
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,42.6 to 49.7,77
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,49.7 to 56.8,243
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,56.8 to 63.9,438
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,63.9 to 71.0,729
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,71.0 to 78.1,833
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,78.1 to 85.2,474
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,85.2 to 92.3,332
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,92.3 to 99.4,131
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,99.4 to 106.5,58
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,106.5 to 113.6,17
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,113.6 to 120.7,4
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,120.7 to 127.8,5
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,127.8 to 134.9,0
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,134.9 to 142.0,1
+Race/ethnicity · Non-Hispanic Black,LBXTC,69.0 to 106.2,43
+Race/ethnicity · Non-Hispanic Black,LBXTC,106.2 to 143.4,440
+Race/ethnicity · Non-Hispanic Black,LBXTC,143.4 to 180.6,1105
+Race/ethnicity · Non-Hispanic Black,LBXTC,180.6 to 217.8,1011
+Race/ethnicity · Non-Hispanic Black,LBXTC,217.8 to 255.0,453
+Race/ethnicity · Non-Hispanic Black,LBXTC,255.0 to 292.2,136
+Race/ethnicity · Non-Hispanic Black,LBXTC,292.2 to 329.4,24
+Race/ethnicity · Non-Hispanic Black,LBXTC,329.4 to 366.6,9
+Race/ethnicity · Non-Hispanic Black,LBXTC,366.6 to 403.8,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,403.8 to 441.0,2
+Race/ethnicity · Non-Hispanic Black,LBXTC,441.0 to 478.2,1
+Race/ethnicity · Non-Hispanic Black,LBXTC,478.2 to 515.4,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,515.4 to 552.6,1
+Race/ethnicity · Non-Hispanic Black,LBXTC,552.6 to 589.8,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,589.8 to 627.0,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,627.0 to 664.2,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,664.2 to 701.4,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,701.4 to 738.6,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,738.6 to 775.8,0
+Race/ethnicity · Non-Hispanic Black,LBXTC,775.8 to 813.0,0
+Race/ethnicity · Non-Hispanic Black,LBDHDD,6.0 to 17.0,1
+Race/ethnicity · Non-Hispanic Black,LBDHDD,17.0 to 28.0,39
+Race/ethnicity · Non-Hispanic Black,LBDHDD,28.0 to 39.0,316
+Race/ethnicity · Non-Hispanic Black,LBDHDD,39.0 to 50.0,869
+Race/ethnicity · Non-Hispanic Black,LBDHDD,50.0 to 61.0,880
+Race/ethnicity · Non-Hispanic Black,LBDHDD,61.0 to 72.0,550
+Race/ethnicity · Non-Hispanic Black,LBDHDD,72.0 to 83.0,335
+Race/ethnicity · Non-Hispanic Black,LBDHDD,83.0 to 94.0,142
+Race/ethnicity · Non-Hispanic Black,LBDHDD,94.0 to 105.0,43
+Race/ethnicity · Non-Hispanic Black,LBDHDD,105.0 to 116.0,24
+Race/ethnicity · Non-Hispanic Black,LBDHDD,116.0 to 127.0,12
+Race/ethnicity · Non-Hispanic Black,LBDHDD,127.0 to 138.0,7
+Race/ethnicity · Non-Hispanic Black,LBDHDD,138.0 to 149.0,3
+Race/ethnicity · Non-Hispanic Black,LBDHDD,149.0 to 160.0,2
+Race/ethnicity · Non-Hispanic Black,LBDHDD,160.0 to 171.0,1
+Race/ethnicity · Non-Hispanic Black,LBDHDD,171.0 to 182.0,0
+Race/ethnicity · Non-Hispanic Black,LBDHDD,182.0 to 193.0,1
+Race/ethnicity · Non-Hispanic Black,LBDHDD,193.0 to 204.0,0
+Race/ethnicity · Non-Hispanic Black,LBDHDD,204.0 to 215.0,0
+Race/ethnicity · Non-Hispanic Black,LBDHDD,215.0 to 226.0,0
+Race/ethnicity · Non-Hispanic Black,Diabetes,No,2956
+Race/ethnicity · Non-Hispanic Black,Diabetes,Yes,589
+Race/ethnicity · Non-Hispanic Black,Smoking_Status,Never,2087
+Race/ethnicity · Non-Hispanic Black,Smoking_Status,Current,892
+Race/ethnicity · Non-Hispanic Black,Smoking_Status,Former,689
+Race/ethnicity · Non-Hispanic Black,Sex,Female,1914
+Race/ethnicity · Non-Hispanic Black,Sex,Male,1759
+Race/ethnicity · Non-Hispanic Black,Race/ethnicity,Non-Hispanic Black,3673
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,20.0 to 24.0,362
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,24.0 to 28.0,371
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,28.0 to 32.0,393
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,32.0 to 36.0,377
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,36.0 to 40.0,373
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,40.0 to 44.0,326
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,44.0 to 48.0,381
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,48.0 to 52.0,351
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,52.0 to 56.0,395
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,56.0 to 60.0,396
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,60.0 to 64.0,396
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,64.0 to 68.0,335
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,68.0 to 72.0,387
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,72.0 to 76.0,361
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,76.0 to 80.0,1066
+Race/ethnicity · Non-Hispanic White,BMXBMI,14.1 to 17.7,54
+Race/ethnicity · Non-Hispanic White,BMXBMI,17.7 to 21.3,472
+Race/ethnicity · Non-Hispanic White,BMXBMI,21.3 to 24.9,1148
+Race/ethnicity · Non-Hispanic White,BMXBMI,24.9 to 28.5,1431
+Race/ethnicity · Non-Hispanic White,BMXBMI,28.5 to 32.1,1119
+Race/ethnicity · Non-Hispanic White,BMXBMI,32.1 to 35.7,743
+Race/ethnicity · Non-Hispanic White,BMXBMI,35.7 to 39.3,411
+Race/ethnicity · Non-Hispanic White,BMXBMI,39.3 to 42.9,229
+Race/ethnicity · Non-Hispanic White,BMXBMI,42.9 to 46.5,141
+Race/ethnicity · Non-Hispanic White,BMXBMI,46.5 to 50.2,69
+Race/ethnicity · Non-Hispanic White,BMXBMI,50.2 to 53.8,40
+Race/ethnicity · Non-Hispanic White,BMXBMI,53.8 to 57.4,26
+Race/ethnicity · Non-Hispanic White,BMXBMI,57.4 to 61.0,13
+Race/ethnicity · Non-Hispanic White,BMXBMI,61.0 to 64.6,9
+Race/ethnicity · Non-Hispanic White,BMXBMI,64.6 to 68.2,4
+Race/ethnicity · Non-Hispanic White,BMXBMI,68.2 to 71.8,1
+Race/ethnicity · Non-Hispanic White,BMXBMI,71.8 to 75.4,1
+Race/ethnicity · Non-Hispanic White,BMXBMI,75.4 to 79.0,0
+Race/ethnicity · Non-Hispanic White,BMXBMI,79.0 to 82.6,0
+Race/ethnicity · Non-Hispanic White,BMXBMI,82.6 to 86.2,0
+Race/ethnicity · Non-Hispanic White,Systolic_BP,64.7 to 73.3,2
+Race/ethnicity · Non-Hispanic White,Systolic_BP,73.3 to 82.0,3
+Race/ethnicity · Non-Hispanic White,Systolic_BP,82.0 to 90.7,26
+Race/ethnicity · Non-Hispanic White,Systolic_BP,90.7 to 99.3,226
+Race/ethnicity · Non-Hispanic White,Systolic_BP,99.3 to 108.0,679
+Race/ethnicity · Non-Hispanic White,Systolic_BP,108.0 to 116.7,1207
+Race/ethnicity · Non-Hispanic White,Systolic_BP,116.7 to 125.3,1319
+Race/ethnicity · Non-Hispanic White,Systolic_BP,125.3 to 134.0,846
+Race/ethnicity · Non-Hispanic White,Systolic_BP,134.0 to 142.7,657
+Race/ethnicity · Non-Hispanic White,Systolic_BP,142.7 to 151.3,355
+Race/ethnicity · Non-Hispanic White,Systolic_BP,151.3 to 160.0,212
+Race/ethnicity · Non-Hispanic White,Systolic_BP,160.0 to 168.7,131
+Race/ethnicity · Non-Hispanic White,Systolic_BP,168.7 to 177.3,61
+Race/ethnicity · Non-Hispanic White,Systolic_BP,177.3 to 186.0,46
+Race/ethnicity · Non-Hispanic White,Systolic_BP,186.0 to 194.7,20
+Race/ethnicity · Non-Hispanic White,Systolic_BP,194.7 to 203.3,10
+Race/ethnicity · Non-Hispanic White,Systolic_BP,203.3 to 212.0,3
+Race/ethnicity · Non-Hispanic White,Systolic_BP,212.0 to 220.7,1
+Race/ethnicity · Non-Hispanic White,Systolic_BP,220.7 to 229.3,2
+Race/ethnicity · Non-Hispanic White,Systolic_BP,229.3 to 238.0,2
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,0.0 to 7.1,22
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,7.1 to 14.2,6
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,14.2 to 21.3,12
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,21.3 to 28.4,9
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,28.4 to 35.5,24
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,35.5 to 42.6,45
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,42.6 to 49.7,135
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,49.7 to 56.8,483
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,56.8 to 63.9,845
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,63.9 to 71.0,1512
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,71.0 to 78.1,1453
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,78.1 to 85.2,753
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,85.2 to 92.3,367
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,92.3 to 99.4,102
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,99.4 to 106.5,30
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,106.5 to 113.6,5
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,113.6 to 120.7,4
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,120.7 to 127.8,1
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,127.8 to 134.9,0
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,134.9 to 142.0,0
+Race/ethnicity · Non-Hispanic White,LBXTC,69.0 to 106.2,46
+Race/ethnicity · Non-Hispanic White,LBXTC,106.2 to 143.4,678
+Race/ethnicity · Non-Hispanic White,LBXTC,143.4 to 180.6,1867
+Race/ethnicity · Non-Hispanic White,LBXTC,180.6 to 217.8,1870
+Race/ethnicity · Non-Hispanic White,LBXTC,217.8 to 255.0,915
+Race/ethnicity · Non-Hispanic White,LBXTC,255.0 to 292.2,305
+Race/ethnicity · Non-Hispanic White,LBXTC,292.2 to 329.4,62
+Race/ethnicity · Non-Hispanic White,LBXTC,329.4 to 366.6,18
+Race/ethnicity · Non-Hispanic White,LBXTC,366.6 to 403.8,2
+Race/ethnicity · Non-Hispanic White,LBXTC,403.8 to 441.0,3
+Race/ethnicity · Non-Hispanic White,LBXTC,441.0 to 478.2,1
+Race/ethnicity · Non-Hispanic White,LBXTC,478.2 to 515.4,0
+Race/ethnicity · Non-Hispanic White,LBXTC,515.4 to 552.6,1
+Race/ethnicity · Non-Hispanic White,LBXTC,552.6 to 589.8,0
+Race/ethnicity · Non-Hispanic White,LBXTC,589.8 to 627.0,0
+Race/ethnicity · Non-Hispanic White,LBXTC,627.0 to 664.2,0
+Race/ethnicity · Non-Hispanic White,LBXTC,664.2 to 701.4,0
+Race/ethnicity · Non-Hispanic White,LBXTC,701.4 to 738.6,0
+Race/ethnicity · Non-Hispanic White,LBXTC,738.6 to 775.8,0
+Race/ethnicity · Non-Hispanic White,LBXTC,775.8 to 813.0,1
+Race/ethnicity · Non-Hispanic White,LBDHDD,6.0 to 17.0,2
+Race/ethnicity · Non-Hispanic White,LBDHDD,17.0 to 28.0,104
+Race/ethnicity · Non-Hispanic White,LBDHDD,28.0 to 39.0,905
+Race/ethnicity · Non-Hispanic White,LBDHDD,39.0 to 50.0,1715
+Race/ethnicity · Non-Hispanic White,LBDHDD,50.0 to 61.0,1380
+Race/ethnicity · Non-Hispanic White,LBDHDD,61.0 to 72.0,838
+Race/ethnicity · Non-Hispanic White,LBDHDD,72.0 to 83.0,481
+Race/ethnicity · Non-Hispanic White,LBDHDD,83.0 to 94.0,200
+Race/ethnicity · Non-Hispanic White,LBDHDD,94.0 to 105.0,86
+Race/ethnicity · Non-Hispanic White,LBDHDD,105.0 to 116.0,30
+Race/ethnicity · Non-Hispanic White,LBDHDD,116.0 to 127.0,14
+Race/ethnicity · Non-Hispanic White,LBDHDD,127.0 to 138.0,6
+Race/ethnicity · Non-Hispanic White,LBDHDD,138.0 to 149.0,3
+Race/ethnicity · Non-Hispanic White,LBDHDD,149.0 to 160.0,2
+Race/ethnicity · Non-Hispanic White,LBDHDD,160.0 to 171.0,1
+Race/ethnicity · Non-Hispanic White,LBDHDD,171.0 to 182.0,1
+Race/ethnicity · Non-Hispanic White,LBDHDD,182.0 to 193.0,0
+Race/ethnicity · Non-Hispanic White,LBDHDD,193.0 to 204.0,0
+Race/ethnicity · Non-Hispanic White,LBDHDD,204.0 to 215.0,0
+Race/ethnicity · Non-Hispanic White,LBDHDD,215.0 to 226.0,1
+Race/ethnicity · Non-Hispanic White,Diabetes,No,5320
+Race/ethnicity · Non-Hispanic White,Diabetes,Yes,786
+Race/ethnicity · Non-Hispanic White,Smoking_Status,Never,3002
+Race/ethnicity · Non-Hispanic White,Smoking_Status,Former,1848
+Race/ethnicity · Non-Hispanic White,Smoking_Status,Current,1416
+Race/ethnicity · Non-Hispanic White,Sex,Female,3176
+Race/ethnicity · Non-Hispanic White,Sex,Male,3094
+Race/ethnicity · Non-Hispanic White,Race/ethnicity,Non-Hispanic White,6270
+Race/ethnicity · Other / Multiracial,RIDAGEYR,20.0 to 24.0,57
+Race/ethnicity · Other / Multiracial,RIDAGEYR,24.0 to 28.0,55
+Race/ethnicity · Other / Multiracial,RIDAGEYR,28.0 to 32.0,62
+Race/ethnicity · Other / Multiracial,RIDAGEYR,32.0 to 36.0,58
+Race/ethnicity · Other / Multiracial,RIDAGEYR,36.0 to 40.0,45
+Race/ethnicity · Other / Multiracial,RIDAGEYR,40.0 to 44.0,50
+Race/ethnicity · Other / Multiracial,RIDAGEYR,44.0 to 48.0,46
+Race/ethnicity · Other / Multiracial,RIDAGEYR,48.0 to 52.0,40
+Race/ethnicity · Other / Multiracial,RIDAGEYR,52.0 to 56.0,40
+Race/ethnicity · Other / Multiracial,RIDAGEYR,56.0 to 60.0,44
+Race/ethnicity · Other / Multiracial,RIDAGEYR,60.0 to 64.0,33
+Race/ethnicity · Other / Multiracial,RIDAGEYR,64.0 to 68.0,30
+Race/ethnicity · Other / Multiracial,RIDAGEYR,68.0 to 72.0,33
+Race/ethnicity · Other / Multiracial,RIDAGEYR,72.0 to 76.0,29
+Race/ethnicity · Other / Multiracial,RIDAGEYR,76.0 to 80.0,34
+Race/ethnicity · Other / Multiracial,BMXBMI,14.1 to 17.7,7
+Race/ethnicity · Other / Multiracial,BMXBMI,17.7 to 21.3,45
+Race/ethnicity · Other / Multiracial,BMXBMI,21.3 to 24.9,119
+Race/ethnicity · Other / Multiracial,BMXBMI,24.9 to 28.5,114
+Race/ethnicity · Other / Multiracial,BMXBMI,28.5 to 32.1,113
+Race/ethnicity · Other / Multiracial,BMXBMI,32.1 to 35.7,99
+Race/ethnicity · Other / Multiracial,BMXBMI,35.7 to 39.3,49
+Race/ethnicity · Other / Multiracial,BMXBMI,39.3 to 42.9,29
+Race/ethnicity · Other / Multiracial,BMXBMI,42.9 to 46.5,21
+Race/ethnicity · Other / Multiracial,BMXBMI,46.5 to 50.2,10
+Race/ethnicity · Other / Multiracial,BMXBMI,50.2 to 53.8,5
+Race/ethnicity · Other / Multiracial,BMXBMI,53.8 to 57.4,3
+Race/ethnicity · Other / Multiracial,BMXBMI,57.4 to 61.0,2
+Race/ethnicity · Other / Multiracial,BMXBMI,61.0 to 64.6,0
+Race/ethnicity · Other / Multiracial,BMXBMI,64.6 to 68.2,1
+Race/ethnicity · Other / Multiracial,BMXBMI,68.2 to 71.8,1
+Race/ethnicity · Other / Multiracial,BMXBMI,71.8 to 75.4,0
+Race/ethnicity · Other / Multiracial,BMXBMI,75.4 to 79.0,0
+Race/ethnicity · Other / Multiracial,BMXBMI,79.0 to 82.6,0
+Race/ethnicity · Other / Multiracial,BMXBMI,82.6 to 86.2,1
+Race/ethnicity · Other / Multiracial,Systolic_BP,64.7 to 73.3,0
+Race/ethnicity · Other / Multiracial,Systolic_BP,73.3 to 82.0,1
+Race/ethnicity · Other / Multiracial,Systolic_BP,82.0 to 90.7,0
+Race/ethnicity · Other / Multiracial,Systolic_BP,90.7 to 99.3,27
+Race/ethnicity · Other / Multiracial,Systolic_BP,99.3 to 108.0,64
+Race/ethnicity · Other / Multiracial,Systolic_BP,108.0 to 116.7,123
+Race/ethnicity · Other / Multiracial,Systolic_BP,116.7 to 125.3,153
+Race/ethnicity · Other / Multiracial,Systolic_BP,125.3 to 134.0,87
+Race/ethnicity · Other / Multiracial,Systolic_BP,134.0 to 142.7,69
+Race/ethnicity · Other / Multiracial,Systolic_BP,142.7 to 151.3,36
+Race/ethnicity · Other / Multiracial,Systolic_BP,151.3 to 160.0,16
+Race/ethnicity · Other / Multiracial,Systolic_BP,160.0 to 168.7,11
+Race/ethnicity · Other / Multiracial,Systolic_BP,168.7 to 177.3,8
+Race/ethnicity · Other / Multiracial,Systolic_BP,177.3 to 186.0,6
+Race/ethnicity · Other / Multiracial,Systolic_BP,186.0 to 194.7,2
+Race/ethnicity · Other / Multiracial,Systolic_BP,194.7 to 203.3,0
+Race/ethnicity · Other / Multiracial,Systolic_BP,203.3 to 212.0,0
+Race/ethnicity · Other / Multiracial,Systolic_BP,212.0 to 220.7,1
+Race/ethnicity · Other / Multiracial,Systolic_BP,220.7 to 229.3,0
+Race/ethnicity · Other / Multiracial,Systolic_BP,229.3 to 238.0,0
+Race/ethnicity · Other / Multiracial,Diastolic_BP,0.0 to 7.1,1
+Race/ethnicity · Other / Multiracial,Diastolic_BP,7.1 to 14.2,1
+Race/ethnicity · Other / Multiracial,Diastolic_BP,14.2 to 21.3,0
+Race/ethnicity · Other / Multiracial,Diastolic_BP,21.3 to 28.4,0
+Race/ethnicity · Other / Multiracial,Diastolic_BP,28.4 to 35.5,1
+Race/ethnicity · Other / Multiracial,Diastolic_BP,35.5 to 42.6,5
+Race/ethnicity · Other / Multiracial,Diastolic_BP,42.6 to 49.7,9
+Race/ethnicity · Other / Multiracial,Diastolic_BP,49.7 to 56.8,42
+Race/ethnicity · Other / Multiracial,Diastolic_BP,56.8 to 63.9,70
+Race/ethnicity · Other / Multiracial,Diastolic_BP,63.9 to 71.0,147
+Race/ethnicity · Other / Multiracial,Diastolic_BP,71.0 to 78.1,163
+Race/ethnicity · Other / Multiracial,Diastolic_BP,78.1 to 85.2,78
+Race/ethnicity · Other / Multiracial,Diastolic_BP,85.2 to 92.3,56
+Race/ethnicity · Other / Multiracial,Diastolic_BP,92.3 to 99.4,18
+Race/ethnicity · Other / Multiracial,Diastolic_BP,99.4 to 106.5,5
+Race/ethnicity · Other / Multiracial,Diastolic_BP,106.5 to 113.6,6
+Race/ethnicity · Other / Multiracial,Diastolic_BP,113.6 to 120.7,1
+Race/ethnicity · Other / Multiracial,Diastolic_BP,120.7 to 127.8,1
+Race/ethnicity · Other / Multiracial,Diastolic_BP,127.8 to 134.9,0
+Race/ethnicity · Other / Multiracial,Diastolic_BP,134.9 to 142.0,0
+Race/ethnicity · Other / Multiracial,LBXTC,69.0 to 106.2,11
+Race/ethnicity · Other / Multiracial,LBXTC,106.2 to 143.4,59
+Race/ethnicity · Other / Multiracial,LBXTC,143.4 to 180.6,202
+Race/ethnicity · Other / Multiracial,LBXTC,180.6 to 217.8,187
+Race/ethnicity · Other / Multiracial,LBXTC,217.8 to 255.0,101
+Race/ethnicity · Other / Multiracial,LBXTC,255.0 to 292.2,23
+Race/ethnicity · Other / Multiracial,LBXTC,292.2 to 329.4,9
+Race/ethnicity · Other / Multiracial,LBXTC,329.4 to 366.6,2
+Race/ethnicity · Other / Multiracial,LBXTC,366.6 to 403.8,0
+Race/ethnicity · Other / Multiracial,LBXTC,403.8 to 441.0,0
+Race/ethnicity · Other / Multiracial,LBXTC,441.0 to 478.2,0
+Race/ethnicity · Other / Multiracial,LBXTC,478.2 to 515.4,0
+Race/ethnicity · Other / Multiracial,LBXTC,515.4 to 552.6,1
+Race/ethnicity · Other / Multiracial,LBXTC,552.6 to 589.8,0
+Race/ethnicity · Other / Multiracial,LBXTC,589.8 to 627.0,0
+Race/ethnicity · Other / Multiracial,LBXTC,627.0 to 664.2,0
+Race/ethnicity · Other / Multiracial,LBXTC,664.2 to 701.4,0
+Race/ethnicity · Other / Multiracial,LBXTC,701.4 to 738.6,0
+Race/ethnicity · Other / Multiracial,LBXTC,738.6 to 775.8,0
+Race/ethnicity · Other / Multiracial,LBXTC,775.8 to 813.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,6.0 to 17.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,17.0 to 28.0,16
+Race/ethnicity · Other / Multiracial,LBDHDD,28.0 to 39.0,117
+Race/ethnicity · Other / Multiracial,LBDHDD,39.0 to 50.0,178
+Race/ethnicity · Other / Multiracial,LBDHDD,50.0 to 61.0,153
+Race/ethnicity · Other / Multiracial,LBDHDD,61.0 to 72.0,59
+Race/ethnicity · Other / Multiracial,LBDHDD,72.0 to 83.0,46
+Race/ethnicity · Other / Multiracial,LBDHDD,83.0 to 94.0,14
+Race/ethnicity · Other / Multiracial,LBDHDD,94.0 to 105.0,7
+Race/ethnicity · Other / Multiracial,LBDHDD,105.0 to 116.0,1
+Race/ethnicity · Other / Multiracial,LBDHDD,116.0 to 127.0,1
+Race/ethnicity · Other / Multiracial,LBDHDD,127.0 to 138.0,1
+Race/ethnicity · Other / Multiracial,LBDHDD,138.0 to 149.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,149.0 to 160.0,1
+Race/ethnicity · Other / Multiracial,LBDHDD,160.0 to 171.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,171.0 to 182.0,1
+Race/ethnicity · Other / Multiracial,LBDHDD,182.0 to 193.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,193.0 to 204.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,204.0 to 215.0,0
+Race/ethnicity · Other / Multiracial,LBDHDD,215.0 to 226.0,0
+Race/ethnicity · Other / Multiracial,Diabetes,No,547
+Race/ethnicity · Other / Multiracial,Diabetes,Yes,91
+Race/ethnicity · Other / Multiracial,Smoking_Status,Never,306
+Race/ethnicity · Other / Multiracial,Smoking_Status,Current,196
+Race/ethnicity · Other / Multiracial,Smoking_Status,Former,154
+Race/ethnicity · Other / Multiracial,Sex,Male,342
+Race/ethnicity · Other / Multiracial,Sex,Female,314
+Race/ethnicity · Other / Multiracial,Race/ethnicity,Other / Multiracial,656
+Race/ethnicity · Other Hispanic,RIDAGEYR,20.0 to 24.0,131
+Race/ethnicity · Other Hispanic,RIDAGEYR,24.0 to 28.0,113
+Race/ethnicity · Other Hispanic,RIDAGEYR,28.0 to 32.0,104
+Race/ethnicity · Other Hispanic,RIDAGEYR,32.0 to 36.0,109
+Race/ethnicity · Other Hispanic,RIDAGEYR,36.0 to 40.0,123
+Race/ethnicity · Other Hispanic,RIDAGEYR,40.0 to 44.0,119
+Race/ethnicity · Other Hispanic,RIDAGEYR,44.0 to 48.0,107
+Race/ethnicity · Other Hispanic,RIDAGEYR,48.0 to 52.0,131
+Race/ethnicity · Other Hispanic,RIDAGEYR,52.0 to 56.0,138
+Race/ethnicity · Other Hispanic,RIDAGEYR,56.0 to 60.0,96
+Race/ethnicity · Other Hispanic,RIDAGEYR,60.0 to 64.0,201
+Race/ethnicity · Other Hispanic,RIDAGEYR,64.0 to 68.0,163
+Race/ethnicity · Other Hispanic,RIDAGEYR,68.0 to 72.0,99
+Race/ethnicity · Other Hispanic,RIDAGEYR,72.0 to 76.0,71
+Race/ethnicity · Other Hispanic,RIDAGEYR,76.0 to 80.0,88
+Race/ethnicity · Other Hispanic,BMXBMI,14.1 to 17.7,8
+Race/ethnicity · Other Hispanic,BMXBMI,17.7 to 21.3,95
+Race/ethnicity · Other Hispanic,BMXBMI,21.3 to 24.9,272
+Race/ethnicity · Other Hispanic,BMXBMI,24.9 to 28.5,444
+Race/ethnicity · Other Hispanic,BMXBMI,28.5 to 32.1,379
+Race/ethnicity · Other Hispanic,BMXBMI,32.1 to 35.7,245
+Race/ethnicity · Other Hispanic,BMXBMI,35.7 to 39.3,124
+Race/ethnicity · Other Hispanic,BMXBMI,39.3 to 42.9,63
+Race/ethnicity · Other Hispanic,BMXBMI,42.9 to 46.5,33
+Race/ethnicity · Other Hispanic,BMXBMI,46.5 to 50.2,15
+Race/ethnicity · Other Hispanic,BMXBMI,50.2 to 53.8,6
+Race/ethnicity · Other Hispanic,BMXBMI,53.8 to 57.4,6
+Race/ethnicity · Other Hispanic,BMXBMI,57.4 to 61.0,1
+Race/ethnicity · Other Hispanic,BMXBMI,61.0 to 64.6,0
+Race/ethnicity · Other Hispanic,BMXBMI,64.6 to 68.2,0
+Race/ethnicity · Other Hispanic,BMXBMI,68.2 to 71.8,0
+Race/ethnicity · Other Hispanic,BMXBMI,71.8 to 75.4,0
+Race/ethnicity · Other Hispanic,BMXBMI,75.4 to 79.0,0
+Race/ethnicity · Other Hispanic,BMXBMI,79.0 to 82.6,0
+Race/ethnicity · Other Hispanic,BMXBMI,82.6 to 86.2,0
+Race/ethnicity · Other Hispanic,Systolic_BP,64.7 to 73.3,0
+Race/ethnicity · Other Hispanic,Systolic_BP,73.3 to 82.0,0
+Race/ethnicity · Other Hispanic,Systolic_BP,82.0 to 90.7,10
+Race/ethnicity · Other Hispanic,Systolic_BP,90.7 to 99.3,74
+Race/ethnicity · Other Hispanic,Systolic_BP,99.3 to 108.0,202
+Race/ethnicity · Other Hispanic,Systolic_BP,108.0 to 116.7,325
+Race/ethnicity · Other Hispanic,Systolic_BP,116.7 to 125.3,336
+Race/ethnicity · Other Hispanic,Systolic_BP,125.3 to 134.0,256
+Race/ethnicity · Other Hispanic,Systolic_BP,134.0 to 142.7,177
+Race/ethnicity · Other Hispanic,Systolic_BP,142.7 to 151.3,103
+Race/ethnicity · Other Hispanic,Systolic_BP,151.3 to 160.0,81
+Race/ethnicity · Other Hispanic,Systolic_BP,160.0 to 168.7,30
+Race/ethnicity · Other Hispanic,Systolic_BP,168.7 to 177.3,18
+Race/ethnicity · Other Hispanic,Systolic_BP,177.3 to 186.0,14
+Race/ethnicity · Other Hispanic,Systolic_BP,186.0 to 194.7,8
+Race/ethnicity · Other Hispanic,Systolic_BP,194.7 to 203.3,4
+Race/ethnicity · Other Hispanic,Systolic_BP,203.3 to 212.0,3
+Race/ethnicity · Other Hispanic,Systolic_BP,212.0 to 220.7,0
+Race/ethnicity · Other Hispanic,Systolic_BP,220.7 to 229.3,0
+Race/ethnicity · Other Hispanic,Systolic_BP,229.3 to 238.0,0
+Race/ethnicity · Other Hispanic,Diastolic_BP,0.0 to 7.1,5
+Race/ethnicity · Other Hispanic,Diastolic_BP,7.1 to 14.2,4
+Race/ethnicity · Other Hispanic,Diastolic_BP,14.2 to 21.3,3
+Race/ethnicity · Other Hispanic,Diastolic_BP,21.3 to 28.4,3
+Race/ethnicity · Other Hispanic,Diastolic_BP,28.4 to 35.5,6
+Race/ethnicity · Other Hispanic,Diastolic_BP,35.5 to 42.6,5
+Race/ethnicity · Other Hispanic,Diastolic_BP,42.6 to 49.7,48
+Race/ethnicity · Other Hispanic,Diastolic_BP,49.7 to 56.8,132
+Race/ethnicity · Other Hispanic,Diastolic_BP,56.8 to 63.9,260
+Race/ethnicity · Other Hispanic,Diastolic_BP,63.9 to 71.0,397
+Race/ethnicity · Other Hispanic,Diastolic_BP,71.0 to 78.1,435
+Race/ethnicity · Other Hispanic,Diastolic_BP,78.1 to 85.2,193
+Race/ethnicity · Other Hispanic,Diastolic_BP,85.2 to 92.3,103
+Race/ethnicity · Other Hispanic,Diastolic_BP,92.3 to 99.4,32
+Race/ethnicity · Other Hispanic,Diastolic_BP,99.4 to 106.5,10
+Race/ethnicity · Other Hispanic,Diastolic_BP,106.5 to 113.6,5
+Race/ethnicity · Other Hispanic,Diastolic_BP,113.6 to 120.7,0
+Race/ethnicity · Other Hispanic,Diastolic_BP,120.7 to 127.8,0
+Race/ethnicity · Other Hispanic,Diastolic_BP,127.8 to 134.9,0
+Race/ethnicity · Other Hispanic,Diastolic_BP,134.9 to 142.0,0
+Race/ethnicity · Other Hispanic,LBXTC,69.0 to 106.2,10
+Race/ethnicity · Other Hispanic,LBXTC,106.2 to 143.4,160
+Race/ethnicity · Other Hispanic,LBXTC,143.4 to 180.6,486
+Race/ethnicity · Other Hispanic,LBXTC,180.6 to 217.8,570
+Race/ethnicity · Other Hispanic,LBXTC,217.8 to 255.0,287
+Race/ethnicity · Other Hispanic,LBXTC,255.0 to 292.2,96
+Race/ethnicity · Other Hispanic,LBXTC,292.2 to 329.4,10
+Race/ethnicity · Other Hispanic,LBXTC,329.4 to 366.6,5
+Race/ethnicity · Other Hispanic,LBXTC,366.6 to 403.8,1
+Race/ethnicity · Other Hispanic,LBXTC,403.8 to 441.0,0
+Race/ethnicity · Other Hispanic,LBXTC,441.0 to 478.2,0
+Race/ethnicity · Other Hispanic,LBXTC,478.2 to 515.4,0
+Race/ethnicity · Other Hispanic,LBXTC,515.4 to 552.6,0
+Race/ethnicity · Other Hispanic,LBXTC,552.6 to 589.8,0
+Race/ethnicity · Other Hispanic,LBXTC,589.8 to 627.0,1
+Race/ethnicity · Other Hispanic,LBXTC,627.0 to 664.2,0
+Race/ethnicity · Other Hispanic,LBXTC,664.2 to 701.4,0
+Race/ethnicity · Other Hispanic,LBXTC,701.4 to 738.6,0
+Race/ethnicity · Other Hispanic,LBXTC,738.6 to 775.8,0
+Race/ethnicity · Other Hispanic,LBXTC,775.8 to 813.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,6.0 to 17.0,2
+Race/ethnicity · Other Hispanic,LBDHDD,17.0 to 28.0,28
+Race/ethnicity · Other Hispanic,LBDHDD,28.0 to 39.0,276
+Race/ethnicity · Other Hispanic,LBDHDD,39.0 to 50.0,560
+Race/ethnicity · Other Hispanic,LBDHDD,50.0 to 61.0,373
+Race/ethnicity · Other Hispanic,LBDHDD,61.0 to 72.0,213
+Race/ethnicity · Other Hispanic,LBDHDD,72.0 to 83.0,105
+Race/ethnicity · Other Hispanic,LBDHDD,83.0 to 94.0,53
+Race/ethnicity · Other Hispanic,LBDHDD,94.0 to 105.0,9
+Race/ethnicity · Other Hispanic,LBDHDD,105.0 to 116.0,5
+Race/ethnicity · Other Hispanic,LBDHDD,116.0 to 127.0,2
+Race/ethnicity · Other Hispanic,LBDHDD,127.0 to 138.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,138.0 to 149.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,149.0 to 160.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,160.0 to 171.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,171.0 to 182.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,182.0 to 193.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,193.0 to 204.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,204.0 to 215.0,0
+Race/ethnicity · Other Hispanic,LBDHDD,215.0 to 226.0,0
+Race/ethnicity · Other Hispanic,Diabetes,No,1490
+Race/ethnicity · Other Hispanic,Diabetes,Yes,257
+Race/ethnicity · Other Hispanic,Smoking_Status,Never,1117
+Race/ethnicity · Other Hispanic,Smoking_Status,Former,435
+Race/ethnicity · Other Hispanic,Smoking_Status,Current,240
+Race/ethnicity · Other Hispanic,Sex,Female,1006
+Race/ethnicity · Other Hispanic,Sex,Male,787
+Race/ethnicity · Other Hispanic,Race/ethnicity,Other Hispanic,1793
+Age · 20–39,RIDAGEYR,20.0 to 24.0,1082
+Age · 20–39,RIDAGEYR,24.0 to 28.0,1117
+Age · 20–39,RIDAGEYR,28.0 to 32.0,1150
+Age · 20–39,RIDAGEYR,32.0 to 36.0,1143
+Age · 20–39,RIDAGEYR,36.0 to 40.0,1102
+Age · 20–39,RIDAGEYR,40.0 to 44.0,0
+Age · 20–39,RIDAGEYR,44.0 to 48.0,0
+Age · 20–39,RIDAGEYR,48.0 to 52.0,0
+Age · 20–39,RIDAGEYR,52.0 to 56.0,0
+Age · 20–39,RIDAGEYR,56.0 to 60.0,0
+Age · 20–39,RIDAGEYR,60.0 to 64.0,0
+Age · 20–39,RIDAGEYR,64.0 to 68.0,0
+Age · 20–39,RIDAGEYR,68.0 to 72.0,0
+Age · 20–39,RIDAGEYR,72.0 to 76.0,0
+Age · 20–39,RIDAGEYR,76.0 to 80.0,0
+Age · 20–39,BMXBMI,14.1 to 17.7,74
+Age · 20–39,BMXBMI,17.7 to 21.3,627
+Age · 20–39,BMXBMI,21.3 to 24.9,1127
+Age · 20–39,BMXBMI,24.9 to 28.5,1120
+Age · 20–39,BMXBMI,28.5 to 32.1,881
+Age · 20–39,BMXBMI,32.1 to 35.7,594
+Age · 20–39,BMXBMI,35.7 to 39.3,356
+Age · 20–39,BMXBMI,39.3 to 42.9,215
+Age · 20–39,BMXBMI,42.9 to 46.5,133
+Age · 20–39,BMXBMI,46.5 to 50.2,63
+Age · 20–39,BMXBMI,50.2 to 53.8,40
+Age · 20–39,BMXBMI,53.8 to 57.4,23
+Age · 20–39,BMXBMI,57.4 to 61.0,22
+Age · 20–39,BMXBMI,61.0 to 64.6,8
+Age · 20–39,BMXBMI,64.6 to 68.2,5
+Age · 20–39,BMXBMI,68.2 to 71.8,2
+Age · 20–39,BMXBMI,71.8 to 75.4,0
+Age · 20–39,BMXBMI,75.4 to 79.0,0
+Age · 20–39,BMXBMI,79.0 to 82.6,0
+Age · 20–39,BMXBMI,82.6 to 86.2,1
+Age · 20–39,Systolic_BP,64.7 to 73.3,0
+Age · 20–39,Systolic_BP,73.3 to 82.0,1
+Age · 20–39,Systolic_BP,82.0 to 90.7,27
+Age · 20–39,Systolic_BP,90.7 to 99.3,340
+Age · 20–39,Systolic_BP,99.3 to 108.0,1065
+Age · 20–39,Systolic_BP,108.0 to 116.7,1469
+Age · 20–39,Systolic_BP,116.7 to 125.3,1263
+Age · 20–39,Systolic_BP,125.3 to 134.0,530
+Age · 20–39,Systolic_BP,134.0 to 142.7,269
+Age · 20–39,Systolic_BP,142.7 to 151.3,77
+Age · 20–39,Systolic_BP,151.3 to 160.0,36
+Age · 20–39,Systolic_BP,160.0 to 168.7,17
+Age · 20–39,Systolic_BP,168.7 to 177.3,6
+Age · 20–39,Systolic_BP,177.3 to 186.0,6
+Age · 20–39,Systolic_BP,186.0 to 194.7,2
+Age · 20–39,Systolic_BP,194.7 to 203.3,0
+Age · 20–39,Systolic_BP,203.3 to 212.0,0
+Age · 20–39,Systolic_BP,212.0 to 220.7,0
+Age · 20–39,Systolic_BP,220.7 to 229.3,0
+Age · 20–39,Systolic_BP,229.3 to 238.0,0
+Age · 20–39,Diastolic_BP,0.0 to 7.1,5
+Age · 20–39,Diastolic_BP,7.1 to 14.2,3
+Age · 20–39,Diastolic_BP,14.2 to 21.3,3
+Age · 20–39,Diastolic_BP,21.3 to 28.4,5
+Age · 20–39,Diastolic_BP,28.4 to 35.5,10
+Age · 20–39,Diastolic_BP,35.5 to 42.6,24
+Age · 20–39,Diastolic_BP,42.6 to 49.7,116
+Age · 20–39,Diastolic_BP,49.7 to 56.8,456
+Age · 20–39,Diastolic_BP,56.8 to 63.9,886
+Age · 20–39,Diastolic_BP,63.9 to 71.0,1430
+Age · 20–39,Diastolic_BP,71.0 to 78.1,1292
+Age · 20–39,Diastolic_BP,78.1 to 85.2,531
+Age · 20–39,Diastolic_BP,85.2 to 92.3,218
+Age · 20–39,Diastolic_BP,92.3 to 99.4,83
+Age · 20–39,Diastolic_BP,99.4 to 106.5,32
+Age · 20–39,Diastolic_BP,106.5 to 113.6,6
+Age · 20–39,Diastolic_BP,113.6 to 120.7,5
+Age · 20–39,Diastolic_BP,120.7 to 127.8,2
+Age · 20–39,Diastolic_BP,127.8 to 134.9,0
+Age · 20–39,Diastolic_BP,134.9 to 142.0,1
+Age · 20–39,LBXTC,69.0 to 106.2,36
+Age · 20–39,LBXTC,106.2 to 143.4,684
+Age · 20–39,LBXTC,143.4 to 180.6,1990
+Age · 20–39,LBXTC,180.6 to 217.8,1510
+Age · 20–39,LBXTC,217.8 to 255.0,598
+Age · 20–39,LBXTC,255.0 to 292.2,153
+Age · 20–39,LBXTC,292.2 to 329.4,30
+Age · 20–39,LBXTC,329.4 to 366.6,10
+Age · 20–39,LBXTC,366.6 to 403.8,3
+Age · 20–39,LBXTC,403.8 to 441.0,3
+Age · 20–39,LBXTC,441.0 to 478.2,0
+Age · 20–39,LBXTC,478.2 to 515.4,0
+Age · 20–39,LBXTC,515.4 to 552.6,0
+Age · 20–39,LBXTC,552.6 to 589.8,0
+Age · 20–39,LBXTC,589.8 to 627.0,0
+Age · 20–39,LBXTC,627.0 to 664.2,0
+Age · 20–39,LBXTC,664.2 to 701.4,0
+Age · 20–39,LBXTC,701.4 to 738.6,0
+Age · 20–39,LBXTC,738.6 to 775.8,0
+Age · 20–39,LBXTC,775.8 to 813.0,0
+Age · 20–39,LBDHDD,6.0 to 17.0,6
+Age · 20–39,LBDHDD,17.0 to 28.0,96
+Age · 20–39,LBDHDD,28.0 to 39.0,781
+Age · 20–39,LBDHDD,39.0 to 50.0,1565
+Age · 20–39,LBDHDD,50.0 to 61.0,1299
+Age · 20–39,LBDHDD,61.0 to 72.0,702
+Age · 20–39,LBDHDD,72.0 to 83.0,364
+Age · 20–39,LBDHDD,83.0 to 94.0,142
+Age · 20–39,LBDHDD,94.0 to 105.0,37
+Age · 20–39,LBDHDD,105.0 to 116.0,11
+Age · 20–39,LBDHDD,116.0 to 127.0,6
+Age · 20–39,LBDHDD,127.0 to 138.0,4
+Age · 20–39,LBDHDD,138.0 to 149.0,0
+Age · 20–39,LBDHDD,149.0 to 160.0,1
+Age · 20–39,LBDHDD,160.0 to 171.0,2
+Age · 20–39,LBDHDD,171.0 to 182.0,0
+Age · 20–39,LBDHDD,182.0 to 193.0,1
+Age · 20–39,LBDHDD,193.0 to 204.0,0
+Age · 20–39,LBDHDD,204.0 to 215.0,0
+Age · 20–39,LBDHDD,215.0 to 226.0,0
+Age · 20–39,Diabetes,No,5395
+Age · 20–39,Diabetes,Yes,138
+Age · 20–39,Smoking_Status,Never,3594
+Age · 20–39,Smoking_Status,Current,1263
+Age · 20–39,Smoking_Status,Former,734
+Age · 20–39,Sex,Female,2907
+Age · 20–39,Sex,Male,2687
+Age · 20–39,Race/ethnicity,Non-Hispanic White,1876
+Age · 20–39,Race/ethnicity,Non-Hispanic Black,1176
+Age · 20–39,Race/ethnicity,Mexican American,905
+Age · 20–39,Race/ethnicity,Non-Hispanic Asian,780
+Age · 20–39,Race/ethnicity,Other Hispanic,580
+Age · 20–39,Race/ethnicity,Other / Multiracial,277
+Age · 40–59,RIDAGEYR,20.0 to 24.0,0
+Age · 40–59,RIDAGEYR,24.0 to 28.0,0
+Age · 40–59,RIDAGEYR,28.0 to 32.0,0
+Age · 40–59,RIDAGEYR,32.0 to 36.0,0
+Age · 40–59,RIDAGEYR,36.0 to 40.0,0
+Age · 40–59,RIDAGEYR,40.0 to 44.0,1143
+Age · 40–59,RIDAGEYR,44.0 to 48.0,1129
+Age · 40–59,RIDAGEYR,48.0 to 52.0,1071
+Age · 40–59,RIDAGEYR,52.0 to 56.0,1169
+Age · 40–59,RIDAGEYR,56.0 to 60.0,1059
+Age · 40–59,RIDAGEYR,60.0 to 64.0,0
+Age · 40–59,RIDAGEYR,64.0 to 68.0,0
+Age · 40–59,RIDAGEYR,68.0 to 72.0,0
+Age · 40–59,RIDAGEYR,72.0 to 76.0,0
+Age · 40–59,RIDAGEYR,76.0 to 80.0,0
+Age · 40–59,BMXBMI,14.1 to 17.7,28
+Age · 40–59,BMXBMI,17.7 to 21.3,331
+Age · 40–59,BMXBMI,21.3 to 24.9,960
+Age · 40–59,BMXBMI,24.9 to 28.5,1237
+Age · 40–59,BMXBMI,28.5 to 32.1,1070
+Age · 40–59,BMXBMI,32.1 to 35.7,725
+Age · 40–59,BMXBMI,35.7 to 39.3,417
+Age · 40–59,BMXBMI,39.3 to 42.9,239
+Age · 40–59,BMXBMI,42.9 to 46.5,142
+Age · 40–59,BMXBMI,46.5 to 50.2,82
+Age · 40–59,BMXBMI,50.2 to 53.8,47
+Age · 40–59,BMXBMI,53.8 to 57.4,28
+Age · 40–59,BMXBMI,57.4 to 61.0,4
+Age · 40–59,BMXBMI,61.0 to 64.6,6
+Age · 40–59,BMXBMI,64.6 to 68.2,5
+Age · 40–59,BMXBMI,68.2 to 71.8,1
+Age · 40–59,BMXBMI,71.8 to 75.4,2
+Age · 40–59,BMXBMI,75.4 to 79.0,1
+Age · 40–59,BMXBMI,79.0 to 82.6,0
+Age · 40–59,BMXBMI,82.6 to 86.2,1
+Age · 40–59,Systolic_BP,64.7 to 73.3,3
+Age · 40–59,Systolic_BP,73.3 to 82.0,5
+Age · 40–59,Systolic_BP,82.0 to 90.7,20
+Age · 40–59,Systolic_BP,90.7 to 99.3,168
+Age · 40–59,Systolic_BP,99.3 to 108.0,538
+Age · 40–59,Systolic_BP,108.0 to 116.7,1031
+Age · 40–59,Systolic_BP,116.7 to 125.3,1243
+Age · 40–59,Systolic_BP,125.3 to 134.0,875
+Age · 40–59,Systolic_BP,134.0 to 142.7,630
+Age · 40–59,Systolic_BP,142.7 to 151.3,290
+Age · 40–59,Systolic_BP,151.3 to 160.0,195
+Age · 40–59,Systolic_BP,160.0 to 168.7,87
+Age · 40–59,Systolic_BP,168.7 to 177.3,41
+Age · 40–59,Systolic_BP,177.3 to 186.0,28
+Age · 40–59,Systolic_BP,186.0 to 194.7,9
+Age · 40–59,Systolic_BP,194.7 to 203.3,6
+Age · 40–59,Systolic_BP,203.3 to 212.0,6
+Age · 40–59,Systolic_BP,212.0 to 220.7,3
+Age · 40–59,Systolic_BP,220.7 to 229.3,3
+Age · 40–59,Systolic_BP,229.3 to 238.0,1
+Age · 40–59,Diastolic_BP,0.0 to 7.1,3
+Age · 40–59,Diastolic_BP,7.1 to 14.2,3
+Age · 40–59,Diastolic_BP,14.2 to 21.3,3
+Age · 40–59,Diastolic_BP,21.3 to 28.4,2
+Age · 40–59,Diastolic_BP,28.4 to 35.5,6
+Age · 40–59,Diastolic_BP,35.5 to 42.6,10
+Age · 40–59,Diastolic_BP,42.6 to 49.7,35
+Age · 40–59,Diastolic_BP,49.7 to 56.8,175
+Age · 40–59,Diastolic_BP,56.8 to 63.9,451
+Age · 40–59,Diastolic_BP,63.9 to 71.0,1084
+Age · 40–59,Diastolic_BP,71.0 to 78.1,1578
+Age · 40–59,Diastolic_BP,78.1 to 85.2,943
+Age · 40–59,Diastolic_BP,85.2 to 92.3,591
+Age · 40–59,Diastolic_BP,92.3 to 99.4,202
+Age · 40–59,Diastolic_BP,99.4 to 106.5,62
+Age · 40–59,Diastolic_BP,106.5 to 113.6,25
+Age · 40–59,Diastolic_BP,113.6 to 120.7,6
+Age · 40–59,Diastolic_BP,120.7 to 127.8,3
+Age · 40–59,Diastolic_BP,127.8 to 134.9,0
+Age · 40–59,Diastolic_BP,134.9 to 142.0,0
+Age · 40–59,LBXTC,69.0 to 106.2,27
+Age · 40–59,LBXTC,106.2 to 143.4,326
+Age · 40–59,LBXTC,143.4 to 180.6,1382
+Age · 40–59,LBXTC,180.6 to 217.8,1924
+Age · 40–59,LBXTC,217.8 to 255.0,1019
+Age · 40–59,LBXTC,255.0 to 292.2,356
+Age · 40–59,LBXTC,292.2 to 329.4,53
+Age · 40–59,LBXTC,329.4 to 366.6,18
+Age · 40–59,LBXTC,366.6 to 403.8,0
+Age · 40–59,LBXTC,403.8 to 441.0,2
+Age · 40–59,LBXTC,441.0 to 478.2,2
+Age · 40–59,LBXTC,478.2 to 515.4,0
+Age · 40–59,LBXTC,515.4 to 552.6,2
+Age · 40–59,LBXTC,552.6 to 589.8,0
+Age · 40–59,LBXTC,589.8 to 627.0,1
+Age · 40–59,LBXTC,627.0 to 664.2,0
+Age · 40–59,LBXTC,664.2 to 701.4,0
+Age · 40–59,LBXTC,701.4 to 738.6,0
+Age · 40–59,LBXTC,738.6 to 775.8,0
+Age · 40–59,LBXTC,775.8 to 813.0,1
+Age · 40–59,LBDHDD,6.0 to 17.0,1
+Age · 40–59,LBDHDD,17.0 to 28.0,84
+Age · 40–59,LBDHDD,28.0 to 39.0,799
+Age · 40–59,LBDHDD,39.0 to 50.0,1601
+Age · 40–59,LBDHDD,50.0 to 61.0,1253
+Age · 40–59,LBDHDD,61.0 to 72.0,711
+Age · 40–59,LBDHDD,72.0 to 83.0,370
+Age · 40–59,LBDHDD,83.0 to 94.0,169
+Age · 40–59,LBDHDD,94.0 to 105.0,69
+Age · 40–59,LBDHDD,105.0 to 116.0,28
+Age · 40–59,LBDHDD,116.0 to 127.0,16
+Age · 40–59,LBDHDD,127.0 to 138.0,5
+Age · 40–59,LBDHDD,138.0 to 149.0,4
+Age · 40–59,LBDHDD,149.0 to 160.0,1
+Age · 40–59,LBDHDD,160.0 to 171.0,0
+Age · 40–59,LBDHDD,171.0 to 182.0,2
+Age · 40–59,LBDHDD,182.0 to 193.0,0
+Age · 40–59,LBDHDD,193.0 to 204.0,0
+Age · 40–59,LBDHDD,204.0 to 215.0,0
+Age · 40–59,LBDHDD,215.0 to 226.0,0
+Age · 40–59,Diabetes,No,4682
+Age · 40–59,Diabetes,Yes,729
+Age · 40–59,Smoking_Status,Never,3253
+Age · 40–59,Smoking_Status,Current,1228
+Age · 40–59,Smoking_Status,Former,1090
+Age · 40–59,Sex,Female,2959
+Age · 40–59,Sex,Male,2612
+Age · 40–59,Race/ethnicity,Non-Hispanic White,1849
+Age · 40–59,Race/ethnicity,Non-Hispanic Black,1225
+Age · 40–59,Race/ethnicity,Mexican American,846
+Age · 40–59,Race/ethnicity,Non-Hispanic Asian,840
+Age · 40–59,Race/ethnicity,Other Hispanic,591
+Age · 40–59,Race/ethnicity,Other / Multiracial,220
+Age · 60–80,RIDAGEYR,20.0 to 24.0,0
+Age · 60–80,RIDAGEYR,24.0 to 28.0,0
+Age · 60–80,RIDAGEYR,28.0 to 32.0,0
+Age · 60–80,RIDAGEYR,32.0 to 36.0,0
+Age · 60–80,RIDAGEYR,36.0 to 40.0,0
+Age · 60–80,RIDAGEYR,40.0 to 44.0,0
+Age · 60–80,RIDAGEYR,44.0 to 48.0,0
+Age · 60–80,RIDAGEYR,48.0 to 52.0,0
+Age · 60–80,RIDAGEYR,52.0 to 56.0,0
+Age · 60–80,RIDAGEYR,56.0 to 60.0,0
+Age · 60–80,RIDAGEYR,60.0 to 64.0,1413
+Age · 60–80,RIDAGEYR,64.0 to 68.0,1108
+Age · 60–80,RIDAGEYR,68.0 to 72.0,936
+Age · 60–80,RIDAGEYR,72.0 to 76.0,751
+Age · 60–80,RIDAGEYR,76.0 to 80.0,1684
+Age · 60–80,BMXBMI,14.1 to 17.7,45
+Age · 60–80,BMXBMI,17.7 to 21.3,329
+Age · 60–80,BMXBMI,21.3 to 24.9,970
+Age · 60–80,BMXBMI,24.9 to 28.5,1475
+Age · 60–80,BMXBMI,28.5 to 32.1,1181
+Age · 60–80,BMXBMI,32.1 to 35.7,713
+Age · 60–80,BMXBMI,35.7 to 39.3,389
+Age · 60–80,BMXBMI,39.3 to 42.9,181
+Age · 60–80,BMXBMI,42.9 to 46.5,98
+Age · 60–80,BMXBMI,46.5 to 50.2,50
+Age · 60–80,BMXBMI,50.2 to 53.8,24
+Age · 60–80,BMXBMI,53.8 to 57.4,13
+Age · 60–80,BMXBMI,57.4 to 61.0,8
+Age · 60–80,BMXBMI,61.0 to 64.6,6
+Age · 60–80,BMXBMI,64.6 to 68.2,1
+Age · 60–80,BMXBMI,68.2 to 71.8,0
+Age · 60–80,BMXBMI,71.8 to 75.4,0
+Age · 60–80,BMXBMI,75.4 to 79.0,0
+Age · 60–80,BMXBMI,79.0 to 82.6,0
+Age · 60–80,BMXBMI,82.6 to 86.2,1
+Age · 60–80,Systolic_BP,64.7 to 73.3,1
+Age · 60–80,Systolic_BP,73.3 to 82.0,0
+Age · 60–80,Systolic_BP,82.0 to 90.7,10
+Age · 60–80,Systolic_BP,90.7 to 99.3,86
+Age · 60–80,Systolic_BP,99.3 to 108.0,221
+Age · 60–80,Systolic_BP,108.0 to 116.7,595
+Age · 60–80,Systolic_BP,116.7 to 125.3,979
+Age · 60–80,Systolic_BP,125.3 to 134.0,921
+Age · 60–80,Systolic_BP,134.0 to 142.7,954
+Age · 60–80,Systolic_BP,142.7 to 151.3,602
+Age · 60–80,Systolic_BP,151.3 to 160.0,429
+Age · 60–80,Systolic_BP,160.0 to 168.7,273
+Age · 60–80,Systolic_BP,168.7 to 177.3,140
+Age · 60–80,Systolic_BP,177.3 to 186.0,88
+Age · 60–80,Systolic_BP,186.0 to 194.7,60
+Age · 60–80,Systolic_BP,194.7 to 203.3,24
+Age · 60–80,Systolic_BP,203.3 to 212.0,15
+Age · 60–80,Systolic_BP,212.0 to 220.7,6
+Age · 60–80,Systolic_BP,220.7 to 229.3,3
+Age · 60–80,Systolic_BP,229.3 to 238.0,2
+Age · 60–80,Diastolic_BP,0.0 to 7.1,39
+Age · 60–80,Diastolic_BP,7.1 to 14.2,8
+Age · 60–80,Diastolic_BP,14.2 to 21.3,22
+Age · 60–80,Diastolic_BP,21.3 to 28.4,20
+Age · 60–80,Diastolic_BP,28.4 to 35.5,44
+Age · 60–80,Diastolic_BP,35.5 to 42.6,72
+Age · 60–80,Diastolic_BP,42.6 to 49.7,184
+Age · 60–80,Diastolic_BP,49.7 to 56.8,558
+Age · 60–80,Diastolic_BP,56.8 to 63.9,840
+Age · 60–80,Diastolic_BP,63.9 to 71.0,1326
+Age · 60–80,Diastolic_BP,71.0 to 78.1,1227
+Age · 60–80,Diastolic_BP,78.1 to 85.2,612
+Age · 60–80,Diastolic_BP,85.2 to 92.3,310
+Age · 60–80,Diastolic_BP,92.3 to 99.4,91
+Age · 60–80,Diastolic_BP,99.4 to 106.5,41
+Age · 60–80,Diastolic_BP,106.5 to 113.6,11
+Age · 60–80,Diastolic_BP,113.6 to 120.7,1
+Age · 60–80,Diastolic_BP,120.7 to 127.8,2
+Age · 60–80,Diastolic_BP,127.8 to 134.9,0
+Age · 60–80,Diastolic_BP,134.9 to 142.0,1
+Age · 60–80,LBXTC,69.0 to 106.2,77
+Age · 60–80,LBXTC,106.2 to 143.4,727
+Age · 60–80,LBXTC,143.4 to 180.6,1623
+Age · 60–80,LBXTC,180.6 to 217.8,1685
+Age · 60–80,LBXTC,217.8 to 255.0,860
+Age · 60–80,LBXTC,255.0 to 292.2,252
+Age · 60–80,LBXTC,292.2 to 329.4,61
+Age · 60–80,LBXTC,329.4 to 366.6,17
+Age · 60–80,LBXTC,366.6 to 403.8,2
+Age · 60–80,LBXTC,403.8 to 441.0,1
+Age · 60–80,LBXTC,441.0 to 478.2,0
+Age · 60–80,LBXTC,478.2 to 515.4,0
+Age · 60–80,LBXTC,515.4 to 552.6,1
+Age · 60–80,LBXTC,552.6 to 589.8,0
+Age · 60–80,LBXTC,589.8 to 627.0,0
+Age · 60–80,LBXTC,627.0 to 664.2,0
+Age · 60–80,LBXTC,664.2 to 701.4,0
+Age · 60–80,LBXTC,701.4 to 738.6,0
+Age · 60–80,LBXTC,738.6 to 775.8,0
+Age · 60–80,LBXTC,775.8 to 813.0,0
+Age · 60–80,LBDHDD,6.0 to 17.0,1
+Age · 60–80,LBDHDD,17.0 to 28.0,71
+Age · 60–80,LBDHDD,28.0 to 39.0,696
+Age · 60–80,LBDHDD,39.0 to 50.0,1560
+Age · 60–80,LBDHDD,50.0 to 61.0,1314
+Age · 60–80,LBDHDD,61.0 to 72.0,842
+Age · 60–80,LBDHDD,72.0 to 83.0,485
+Age · 60–80,LBDHDD,83.0 to 94.0,201
+Age · 60–80,LBDHDD,94.0 to 105.0,83
+Age · 60–80,LBDHDD,105.0 to 116.0,28
+Age · 60–80,LBDHDD,116.0 to 127.0,10
+Age · 60–80,LBDHDD,127.0 to 138.0,6
+Age · 60–80,LBDHDD,138.0 to 149.0,5
+Age · 60–80,LBDHDD,149.0 to 160.0,3
+Age · 60–80,LBDHDD,160.0 to 171.0,0
+Age · 60–80,LBDHDD,171.0 to 182.0,0
+Age · 60–80,LBDHDD,182.0 to 193.0,0
+Age · 60–80,LBDHDD,193.0 to 204.0,0
+Age · 60–80,LBDHDD,204.0 to 215.0,0
+Age · 60–80,LBDHDD,215.0 to 226.0,1
+Age · 60–80,Diabetes,No,4051
+Age · 60–80,Diabetes,Yes,1575
+Age · 60–80,Smoking_Status,Never,2945
+Age · 60–80,Smoking_Status,Former,2160
+Age · 60–80,Smoking_Status,Current,777
+Age · 60–80,Sex,Female,2984
+Age · 60–80,Sex,Male,2908
+Age · 60–80,Race/ethnicity,Non-Hispanic White,2545
+Age · 60–80,Race/ethnicity,Non-Hispanic Black,1272
+Age · 60–80,Race/ethnicity,Mexican American,746
+Age · 60–80,Race/ethnicity,Other Hispanic,622
+Age · 60–80,Race/ethnicity,Non-Hispanic Asian,548
+Age · 60–80,Race/ethnicity,Other / Multiracial,159

@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#225A91"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF4F9"
+textColor = "#182E47"
+font = "sans serif"
+
+[theme.sidebar]
+primaryColor = "#8BC9FF"
+backgroundColor = "#102840"
+secondaryBackgroundColor = "#203D59"
+textColor = "#F0F6FC"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

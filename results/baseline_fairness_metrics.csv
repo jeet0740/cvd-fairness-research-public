@@ -1,0 +1,17 @@
+Group,Participants,CVD_Cases,TPR,FPR,Model,Category
+Female,1794,178,0.7135,0.229,Logistic Regression,Sex
+Male,1602,206,0.8301,0.2679,Logistic Regression,Sex
+Mexican American,497,35,0.4857,0.1602,Logistic Regression,Race
+Non-Hispanic Asian,449,22,0.6818,0.0749,Logistic Regression,Race
+Non-Hispanic Black,742,96,0.6771,0.3189,Logistic Regression,Race
+Non-Hispanic White,1219,173,0.9017,0.3289,Logistic Regression,Race
+Other / Multiracial,139,18,0.8333,0.2479,Logistic Regression,Race
+Other Hispanic,350,40,0.75,0.1871,Logistic Regression,Race
+Female,1794,178,0.2303,0.0538,Random Forest,Sex
+Male,1602,206,0.4854,0.0938,Random Forest,Sex
+Mexican American,497,35,0.2,0.0519,Random Forest,Race
+Non-Hispanic Asian,449,22,0.0909,0.0164,Random Forest,Race
+Non-Hispanic Black,742,96,0.2917,0.065,Random Forest,Race
+Non-Hispanic White,1219,173,0.5202,0.1185,Random Forest,Race
+Other / Multiracial,139,18,0.3333,0.0744,Random Forest,Race
+Other Hispanic,350,40,0.2,0.0387,Random Forest,Race

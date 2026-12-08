@@ -1,0 +1,17 @@
+Category,Group,Model,Participants,CVD_Positive,Weighted_TPR,Weighted_FPR
+Sex,Female,Baseline Logistic Regression,1721,171,0.746435020603779,0.19015781364205436
+Sex,Male,Baseline Logistic Regression,1516,197,0.8429333509356325,0.2332310439677566
+Sex,Female,Reweighted Logistic Regression,1721,171,0.7697793809226088,0.19207149503825827
+Sex,Male,Reweighted Logistic Regression,1516,197,0.8221337012517089,0.17392325609581805
+Race/Ethnicity,Mexican American,Baseline Logistic Regression,479,34,0.3620866884501441,0.07661789204457357
+Race/Ethnicity,Non-Hispanic Asian,Baseline Logistic Regression,413,22,0.6449864480860161,0.058295021543241975
+Race/Ethnicity,Non-Hispanic Black,Baseline Logistic Regression,721,92,0.5829379627004306,0.22647171432856616
+Race/Ethnicity,Non-Hispanic White,Baseline Logistic Regression,1155,163,0.8888172933722529,0.2557633745485331
+Race/Ethnicity,Other / Multiracial,Baseline Logistic Regression,133,17,0.8486368184867826,0.2221245036205259
+Race/Ethnicity,Other Hispanic,Baseline Logistic Regression,336,40,0.5955728486154999,0.09348055174813827
+Race/Ethnicity,Mexican American,Reweighted Logistic Regression,479,34,0.5501133760527925,0.13179822035365654
+Race/Ethnicity,Non-Hispanic Asian,Reweighted Logistic Regression,413,22,0.8791039135606065,0.17152857500363705
+Race/Ethnicity,Non-Hispanic Black,Reweighted Logistic Regression,721,92,0.6645251540805522,0.2198716985451401
+Race/Ethnicity,Non-Hispanic White,Reweighted Logistic Regression,1155,163,0.852070919294131,0.19195267333424718
+Race/Ethnicity,Other / Multiracial,Reweighted Logistic Regression,133,17,0.7995797079066546,0.20017782555204597
+Race/Ethnicity,Other Hispanic,Reweighted Logistic Regression,336,40,0.5955728486154999,0.11837888987091849

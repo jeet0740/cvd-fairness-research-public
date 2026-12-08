@@ -1,0 +1,121 @@
+Cohort,Field,Missing
+All adults,RIDAGEYR,0
+All adults,BMXBMI,956
+All adults,Systolic_BP,1358
+All adults,Diastolic_BP,1358
+All adults,LBXTC,1621
+All adults,LBDHDD,1621
+All adults,Diabetes,487
+All adults,Smoking_Status,13
+All adults,Sex,0
+All adults,Race/ethnicity,0
+Sex · Female,RIDAGEYR,0
+Sex · Female,BMXBMI,463
+Sex · Female,Systolic_BP,727
+Sex · Female,Diastolic_BP,727
+Sex · Female,LBXTC,816
+Sex · Female,LBDHDD,816
+Sex · Female,Diabetes,255
+Sex · Female,Smoking_Status,6
+Sex · Female,Sex,0
+Sex · Female,Race/ethnicity,0
+Sex · Male,RIDAGEYR,0
+Sex · Male,BMXBMI,493
+Sex · Male,Systolic_BP,631
+Sex · Male,Diastolic_BP,631
+Sex · Male,LBXTC,805
+Sex · Male,LBDHDD,805
+Sex · Male,Diabetes,232
+Sex · Male,Smoking_Status,7
+Sex · Male,Sex,0
+Sex · Male,Race/ethnicity,0
+Race/ethnicity · Mexican American,RIDAGEYR,0
+Race/ethnicity · Mexican American,BMXBMI,139
+Race/ethnicity · Mexican American,Systolic_BP,197
+Race/ethnicity · Mexican American,Diastolic_BP,197
+Race/ethnicity · Mexican American,LBXTC,180
+Race/ethnicity · Mexican American,LBDHDD,180
+Race/ethnicity · Mexican American,Diabetes,60
+Race/ethnicity · Mexican American,Smoking_Status,3
+Race/ethnicity · Mexican American,Sex,0
+Race/ethnicity · Mexican American,Race/ethnicity,0
+Race/ethnicity · Non-Hispanic Asian,RIDAGEYR,0
+Race/ethnicity · Non-Hispanic Asian,BMXBMI,142
+Race/ethnicity · Non-Hispanic Asian,Systolic_BP,233
+Race/ethnicity · Non-Hispanic Asian,Diastolic_BP,233
+Race/ethnicity · Non-Hispanic Asian,LBXTC,264
+Race/ethnicity · Non-Hispanic Asian,LBDHDD,264
+Race/ethnicity · Non-Hispanic Asian,Diabetes,71
+Race/ethnicity · Non-Hispanic Asian,Smoking_Status,0
+Race/ethnicity · Non-Hispanic Asian,Sex,0
+Race/ethnicity · Non-Hispanic Asian,Race/ethnicity,0
+Race/ethnicity · Non-Hispanic Black,RIDAGEYR,0
+Race/ethnicity · Non-Hispanic Black,BMXBMI,177
+Race/ethnicity · Non-Hispanic Black,Systolic_BP,262
+Race/ethnicity · Non-Hispanic Black,Diastolic_BP,262
+Race/ethnicity · Non-Hispanic Black,LBXTC,448
+Race/ethnicity · Non-Hispanic Black,LBDHDD,448
+Race/ethnicity · Non-Hispanic Black,Diabetes,128
+Race/ethnicity · Non-Hispanic Black,Smoking_Status,5
+Race/ethnicity · Non-Hispanic Black,Sex,0
+Race/ethnicity · Non-Hispanic Black,Race/ethnicity,0
+Race/ethnicity · Non-Hispanic White,RIDAGEYR,0
+Race/ethnicity · Non-Hispanic White,BMXBMI,359
+Race/ethnicity · Non-Hispanic White,Systolic_BP,462
+Race/ethnicity · Non-Hispanic White,Diastolic_BP,462
+Race/ethnicity · Non-Hispanic White,LBXTC,501
+Race/ethnicity · Non-Hispanic White,LBDHDD,501
+Race/ethnicity · Non-Hispanic White,Diabetes,164
+Race/ethnicity · Non-Hispanic White,Smoking_Status,4
+Race/ethnicity · Non-Hispanic White,Sex,0
+Race/ethnicity · Non-Hispanic White,Race/ethnicity,0
+Race/ethnicity · Other / Multiracial,RIDAGEYR,0
+Race/ethnicity · Other / Multiracial,BMXBMI,37
+Race/ethnicity · Other / Multiracial,Systolic_BP,52
+Race/ethnicity · Other / Multiracial,Diastolic_BP,52
+Race/ethnicity · Other / Multiracial,LBXTC,61
+Race/ethnicity · Other / Multiracial,LBDHDD,61
+Race/ethnicity · Other / Multiracial,Diabetes,18
+Race/ethnicity · Other / Multiracial,Smoking_Status,0
+Race/ethnicity · Other / Multiracial,Sex,0
+Race/ethnicity · Other / Multiracial,Race/ethnicity,0
+Race/ethnicity · Other Hispanic,RIDAGEYR,0
+Race/ethnicity · Other Hispanic,BMXBMI,102
+Race/ethnicity · Other Hispanic,Systolic_BP,152
+Race/ethnicity · Other Hispanic,Diastolic_BP,152
+Race/ethnicity · Other Hispanic,LBXTC,167
+Race/ethnicity · Other Hispanic,LBDHDD,167
+Race/ethnicity · Other Hispanic,Diabetes,46
+Race/ethnicity · Other Hispanic,Smoking_Status,1
+Race/ethnicity · Other Hispanic,Sex,0
+Race/ethnicity · Other Hispanic,Race/ethnicity,0
+Age · 20–39,RIDAGEYR,0
+Age · 20–39,BMXBMI,303
+Age · 20–39,Systolic_BP,486
+Age · 20–39,Diastolic_BP,486
+Age · 20–39,LBXTC,577
+Age · 20–39,LBDHDD,577
+Age · 20–39,Diabetes,61
+Age · 20–39,Smoking_Status,3
+Age · 20–39,Sex,0
+Age · 20–39,Race/ethnicity,0
+Age · 40–59,RIDAGEYR,0
+Age · 40–59,BMXBMI,245
+Age · 40–59,Systolic_BP,389
+Age · 40–59,Diastolic_BP,389
+Age · 40–59,LBXTC,458
+Age · 40–59,LBDHDD,458
+Age · 40–59,Diabetes,160
+Age · 40–59,Smoking_Status,0
+Age · 40–59,Sex,0
+Age · 40–59,Race/ethnicity,0
+Age · 60–80,RIDAGEYR,0
+Age · 60–80,BMXBMI,408
+Age · 60–80,Systolic_BP,483
+Age · 60–80,Diastolic_BP,483
+Age · 60–80,LBXTC,586
+Age · 60–80,LBDHDD,586
+Age · 60–80,Diabetes,266
+Age · 60–80,Smoking_Status,10
+Age · 60–80,Sex,0
+Age · 60–80,Race/ethnicity,0

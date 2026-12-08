@@ -1,0 +1,5 @@
+Category,Model,Weighted_TPR_Gap,Weighted_FPR_Gap
+Sex,Baseline Logistic Regression,0.09649833033185351,0.04307323032570223
+Sex,Reweighted Logistic Regression,0.052354320329100146,0.01814823894244022
+Race/Ethnicity,Baseline Logistic Regression,0.5267306049221088,0.19746835300529111
+Race/Ethnicity,Reweighted Logistic Regression,0.32899053750781393,0.10149280867422161

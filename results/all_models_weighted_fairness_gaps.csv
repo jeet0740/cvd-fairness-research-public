@@ -1,0 +1,13 @@
+Model,Category,Weighted_TPR_Gap,Highest_TPR_Group,Lowest_TPR_Group,Weighted_FPR_Gap,Highest_FPR_Group,Lowest_FPR_Group
+Logistic Regression,Sex,0.09649833033185351,Male,Female,0.043073230325701595,Male,Female
+Logistic Regression,Race,0.5267306049221088,Non-Hispanic White,Mexican American,0.19746835300529111,Non-Hispanic White,Non-Hispanic Asian
+Random Forest,Sex,0.261403995783432,Male,Female,0.023909199999941802,Male,Female
+Random Forest,Race,0.4223407967363105,Non-Hispanic White,Non-Hispanic Asian,0.06761508038051227,Non-Hispanic White,Non-Hispanic Asian
+Reweighted Logistic Regression,Sex,0.05235432032909981,Male,Female,0.018148238942441025,Female,Male
+Reweighted Logistic Regression,Race,0.3289905375078137,Non-Hispanic Asian,Mexican American,0.10149280867422163,Non-Hispanic Black,Other Hispanic
+Resampled Logistic Regression,Sex,0.01873418763862278,Male,Female,0.03230723272029071,Female,Male
+Resampled Logistic Regression,Race,0.2723721606436018,Non-Hispanic White,Other Hispanic,0.10039003959230516,Non-Hispanic Black,Other Hispanic
+Logistic Regression Without Sensitive Attributes,Sex,0.0910247281371932,Male,Female,0.021736226772473777,Male,Female
+Logistic Regression Without Sensitive Attributes,Race,0.37475320750891916,Non-Hispanic White,Mexican American,0.11047462940814252,Non-Hispanic White,Other Hispanic
+Random Forest Without Sensitive Attributes,Sex,0.13442896903603946,Male,Female,0.017839964911298516,Male,Female
+Random Forest Without Sensitive Attributes,Race,0.251949634928122,Non-Hispanic White,Mexican American,0.03607808088384327,Non-Hispanic White,Other Hispanic

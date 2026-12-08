@@ -1,0 +1,49 @@
+Model,Category,Group,Participants,CVD_Cases,Non_CVD_Cases,Weighted_TPR,Weighted_FPR
+Logistic Regression,Sex,Female,1721,171,1550,0.7464350206037789,0.1901578136420548
+Logistic Regression,Sex,Male,1516,197,1319,0.8429333509356324,0.2332310439677564
+Logistic Regression,Race,Mexican American,479,34,445,0.36208668845014413,0.07661789204457352
+Logistic Regression,Race,Non-Hispanic Asian,413,22,391,0.6449864480860161,0.058295021543241975
+Logistic Regression,Race,Non-Hispanic Black,721,92,629,0.5829379627004306,0.22647171432856614
+Logistic Regression,Race,Non-Hispanic White,1155,163,992,0.8888172933722529,0.2557633745485331
+Logistic Regression,Race,Other / Multiracial,133,17,116,0.8486368184867825,0.2221245036205259
+Logistic Regression,Race,Other Hispanic,336,40,296,0.5955728486154999,0.09348055174813825
+Random Forest,Sex,Female,1721,171,1550,0.26422112006407417,0.048573103353066124
+Random Forest,Sex,Male,1516,197,1319,0.5256251158475062,0.07248230335300793
+Random Forest,Race,Mexican American,479,34,445,0.13565671447801608,0.023933830383806344
+Random Forest,Race,Non-Hispanic Asian,413,22,391,0.07763972727164264,0.011029156162021384
+Random Forest,Race,Non-Hispanic Black,721,92,629,0.21936433247017265,0.03750875119589153
+Random Forest,Race,Non-Hispanic White,1155,163,992,0.4999805240079531,0.07864423654253365
+Random Forest,Race,Other / Multiracial,133,17,116,0.2781981087831052,0.06532845976617227
+Random Forest,Race,Other Hispanic,336,40,296,0.17460803017526336,0.02040461920159962
+Reweighted Logistic Regression,Sex,Female,1721,171,1550,0.7697793809226088,0.1920714950382588
+Reweighted Logistic Regression,Sex,Male,1516,197,1319,0.8221337012517086,0.17392325609581777
+Reweighted Logistic Regression,Race,Mexican American,479,34,445,0.5501133760527926,0.13179822035365651
+Reweighted Logistic Regression,Race,Non-Hispanic Asian,413,22,391,0.8791039135606064,0.171528575003637
+Reweighted Logistic Regression,Race,Non-Hispanic Black,721,92,629,0.6645251540805521,0.21987169854514008
+Reweighted Logistic Regression,Race,Non-Hispanic White,1155,163,992,0.852070919294131,0.1919526733342472
+Reweighted Logistic Regression,Race,Other / Multiracial,133,17,116,0.7995797079066544,0.200177825552046
+Reweighted Logistic Regression,Race,Other Hispanic,336,40,296,0.5955728486154999,0.11837888987091845
+Resampled Logistic Regression,Sex,Female,1721,171,1550,0.7985035626751289,0.20275109744485015
+Resampled Logistic Regression,Sex,Male,1516,197,1319,0.8172377503137517,0.17044386472455944
+Resampled Logistic Regression,Race,Mexican American,479,34,445,0.5964642749005136,0.14187916043575827
+Resampled Logistic Regression,Race,Non-Hispanic Asian,413,22,391,0.8285906251796497,0.16374013243442093
+Resampled Logistic Regression,Race,Non-Hispanic Black,721,92,629,0.6645251540805521,0.2300604071362619
+Resampled Logistic Regression,Race,Non-Hispanic White,1155,163,992,0.8679450092591017,0.19474256819510907
+Resampled Logistic Regression,Race,Other / Multiracial,133,17,116,0.7812799648637841,0.19569652787091782
+Resampled Logistic Regression,Race,Other Hispanic,336,40,296,0.5955728486154999,0.12967036754395675
+Logistic Regression Without Sensitive Attributes,Sex,Female,1721,171,1550,0.7529198599714529,0.1830468642322211
+Logistic Regression Without Sensitive Attributes,Sex,Male,1516,197,1319,0.8439445881086461,0.20478309100469488
+Logistic Regression Without Sensitive Attributes,Race,Mexican American,479,34,445,0.5140640858633337,0.11677168874959137
+Logistic Regression Without Sensitive Attributes,Race,Non-Hispanic Asian,413,22,391,0.7708924931393638,0.1141121214935256
+Logistic Regression Without Sensitive Attributes,Race,Non-Hispanic Black,721,92,629,0.5539052887856198,0.2115436383391906
+Logistic Regression Without Sensitive Attributes,Race,Non-Hispanic White,1155,163,992,0.8888172933722529,0.22006213575477362
+Logistic Regression Without Sensitive Attributes,Race,Other / Multiracial,133,17,116,0.7812799648637841,0.174177656663723
+Logistic Regression Without Sensitive Attributes,Race,Other Hispanic,336,40,296,0.5955728486154999,0.1095875063466311
+Random Forest Without Sensitive Attributes,Sex,Female,1721,171,1550,0.24289390976887154,0.04158051669714673
+Random Forest Without Sensitive Attributes,Sex,Male,1516,197,1319,0.377322878804911,0.05942048160844524
+Random Forest Without Sensitive Attributes,Race,Mexican American,479,34,445,0.11304697582483113,0.044841326175705395
+Random Forest Without Sensitive Attributes,Race,Non-Hispanic Asian,413,22,391,0.14869993360338854,0.022773560079707638
+Random Forest Without Sensitive Attributes,Race,Non-Hispanic Black,721,92,629,0.23503425185236765,0.04751155841231146
+Random Forest Without Sensitive Attributes,Race,Non-Hispanic White,1155,163,992,0.36499661075295314,0.057771792653136825
+Random Forest Without Sensitive Attributes,Race,Other / Multiracial,133,17,116,0.15816764129841285,0.03773164458328892
+Random Forest Without Sensitive Attributes,Race,Other Hispanic,336,40,296,0.274529397806026,0.021693711769293557
